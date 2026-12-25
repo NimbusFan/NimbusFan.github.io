@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="940" height="330" fill="#FFFFFF"/>
+  <line x1="470.0" y1="20.0" x2="470.0" y2="310.0" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <text x="32" y="38" class="panel">a</text><text x="47" y="38" font-size="12" font-weight="600" fill="#1F2328">无向图的连通分量 (极大连通子图)</text><rect x="36" y="56" width="224" height="200" rx="6" fill="#FFFFFF" stroke="#3BA688" stroke-width="0.95" stroke-dasharray="4 3"/><text x="148" y="74" font-size="11" font-weight="700" fill="#3BA688" text-anchor="middle">连通分量 C₁ = {A, B, C, D}</text><line x1="102.0" y1="118.0" x2="186.0" y2="118.0" stroke="#3BA688" stroke-width="1.7"/><line x1="84.0" y1="136.0" x2="84.0" y2="196.0" stroke="#3BA688" stroke-width="1.7"/><line x1="204.0" y1="136.0" x2="204.0" y2="196.0" stroke="#3BA688" stroke-width="1.7"/><line x1="102.0" y1="214.0" x2="186.0" y2="214.0" stroke="#3BA688" stroke-width="1.7"/><line x1="98.1" y1="129.2" x2="189.9" y2="202.8" stroke="#3BA688" stroke-width="1.3" stroke-dasharray="4 3"/><circle cx="84" cy="118" r="18" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="84" y="118" class="lbl" font-size="12.5" fill="#1F2328">A</text><circle cx="204" cy="118" r="18" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="204" y="118" class="lbl" font-size="12.5" fill="#1F2328">B</text><circle cx="84" cy="214" r="18" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="84" y="214" class="lbl" font-size="12.5" fill="#1F2328">C</text><circle cx="204" cy="214" r="18" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="204" y="214" class="lbl" font-size="12.5" fill="#1F2328">D</text><rect x="280" y="56" width="164" height="200" rx="6" fill="#FFFFFF" stroke="#487CB3" stroke-width="0.95" stroke-dasharray="4 3"/><text x="362" y="74" font-size="11" font-weight="700" fill="#487CB3" text-anchor="middle">连通分量 C₂ = {E, F, G}</text><line x1="354.2" y1="132.2" x2="325.8" y2="191.8" stroke="#487CB3" stroke-width="1.7"/><line x1="369.8" y1="132.2" x2="398.2" y2="191.8" stroke="#487CB3" stroke-width="1.7"/><circle cx="362" cy="116" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.15"/><text x="362" y="116" class="lbl" font-size="12.5" fill="#1F2328">E</text><circle cx="318" cy="208" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.15"/><text x="318" y="208" class="lbl" font-size="12.5" fill="#1F2328">F</text><circle cx="406" cy="208" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.15"/><text x="406" y="208" class="lbl" font-size="12.5" fill="#1F2328">G</text><text x="240" y="284" class="sm-c">分量内任意两点可达，且不能再吸收图外其他顶点仍保持连通</text><text x="492" y="38" class="panel">b</text><text x="507" y="38" font-size="12" font-weight="600" fill="#1F2328">有向图的强连通分量 (SCC)</text><rect x="496" y="56" width="206" height="200" rx="6" fill="#FFFFFF" stroke="#D96B43" stroke-width="0.95" stroke-dasharray="4 3"/><text x="599" y="74" font-size="11" font-weight="700" fill="#D96B43" text-anchor="middle">SCC 1 = {A, B, C}</text><line x1="562.0" y1="122.0" x2="636.0" y2="122.0" stroke="#D96B43" stroke-width="1.8" marker-end="url(#a-coral)"/><line x1="646.6" y1="137.4" x2="610.4" y2="196.9" stroke="#D96B43" stroke-width="1.8" marker-end="url(#a-coral)"/><line x1="590.6" y1="198.6" x2="554.4" y2="139.1" stroke="#D96B43" stroke-width="1.8" marker-end="url(#a-coral)"/><circle cx="544" cy="122" r="18" fill="#FBE4CC" stroke="#222222" stroke-width="1.15"/><text x="544" y="122" class="lbl" font-size="12.5" fill="#1F2328">A</text><circle cx="656" cy="122" r="18" fill="#FBE4CC" stroke="#222222" stroke-width="1.15"/><text x="656" y="122" class="lbl" font-size="12.5" fill="#1F2328">B</text><circle cx="600" cy="214" r="18" fill="#FBE4CC" stroke="#222222" stroke-width="1.15"/><text x="600" y="214" class="lbl" font-size="12.5" fill="#1F2328">C</text><rect x="762" y="56" width="142" height="200" rx="6" fill="#FFFFFF" stroke="#487CB3" stroke-width="0.95" stroke-dasharray="4 3"/><text x="833" y="74" font-size="11" font-weight="700" fill="#487CB3" text-anchor="middle">SCC 2 = {D, E}</text><path d="M 841.3 138.0 Q 857.0 168.0 842.5 195.8" fill="none" stroke="#487CB3" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a-plum)"/><path d="M 824.7 198.0 Q 809.0 168.0 823.5 140.2" fill="none" stroke="#487CB3" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a-plum)"/><circle cx="833" cy="122" r="18" fill="#D9F2FB" stroke="#222222" stroke-width="1.15"/><text x="833" y="122" class="lbl" font-size="12.5" fill="#1F2328">D</text><circle cx="833" cy="214" r="18" fill="#D9F2FB" stroke="#222222" stroke-width="1.15"/><text x="833" y="214" class="lbl" font-size="12.5" fill="#1F2328">E</text><line x1="674.0" y1="122.0" x2="813.0" y2="122.0" stroke="#8C929C" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a-muted)"/><rect x="709" y="93.5" width="46" height="17" rx="4" fill="#F2F3F5" stroke="none" stroke-width="0"/><text x="732" y="102" font-size="9.5" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">单向桥</text><text x="700" y="284" class="sm-c">SCC 内任意两点双向可达; 有单向桥 B→D 仍属弱连通而非强连通</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="335" viewBox="0 0 900 335" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="900" height="335" fill="#FFFFFF"/>
+  <text x="32" y="36" class="panel">a</text><text x="47" y="36" font-size="12" font-weight="600" fill="#1F2328">情况 1 (删除叶子结点 12): 删除前定位 p 与 parent</text><line x1="203.6" y1="92.8" x2="144.4" y2="137.2" stroke="#222222" stroke-width="1.2"/><line x1="232.4" y1="92.8" x2="291.6" y2="137.2" stroke="#222222" stroke-width="1.2"/><line x1="119.7" y1="162.8" x2="94.3" y2="199.2" stroke="#C84B4B" stroke-width="1.8" stroke-dasharray="4 3"/><line x1="140.3" y1="162.8" x2="165.7" y2="199.2" stroke="#222222" stroke-width="1.2"/><line x1="295.7" y1="162.8" x2="270.3" y2="199.2" stroke="#222222" stroke-width="1.2"/><line x1="316.3" y1="162.8" x2="341.7" y2="199.2" stroke="#222222" stroke-width="1.2"/><line x1="101" y1="175" x2="113" y2="187" stroke="#C84B4B" stroke-width="2"/><line x1="113" y1="175" x2="101" y2="187" stroke="#C84B4B" stroke-width="2"/><circle cx="84" cy="214" r="22.5" fill="none" stroke="#C84B4B" stroke-width="1" stroke-dasharray="3 2"/><circle cx="84" cy="214" r="18" fill="#FBE4CC" stroke="#C84B4B" stroke-width="1.35"/><text x="84" y="214" class="lbl" font-size="13" fill="#1F2328">12</text><circle cx="130" cy="148" r="18" fill="#FDECC8" stroke="#222222" stroke-width="1.15"/><text x="130" y="148" class="lbl" font-size="13" fill="#1F2328">24</text><circle cx="176" cy="214" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="176" y="214" class="lbl" font-size="13" fill="#1F2328">37</text><circle cx="218" cy="82" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="218" y="82" class="lbl" font-size="13" fill="#1F2328">45</text><circle cx="260" cy="214" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="260" y="214" class="lbl" font-size="13" fill="#1F2328">61</text><circle cx="306" cy="148" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="306" y="148" class="lbl" font-size="13" fill="#1F2328">73</text><circle cx="352" cy="214" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="352" y="214" class="lbl" font-size="13" fill="#1F2328">90</text><rect x="49" y="123" width="54" height="18" rx="4" fill="#FDECC8" stroke="none" stroke-width="0"/><text x="76" y="132" font-size="10" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">parent</text><rect x="26.5" y="239" width="115" height="18" rx="4" fill="#FBE5DA" stroke="none" stroke-width="0"/><text x="84" y="248" font-size="9.8" font-weight="500" fill="#C84B4B" text-anchor="middle" dominant-baseline="central">p (叶结点, 左右皆空)</text><line x1="420" y1="148" x2="480" y2="148" stroke="#3BA688" stroke-width="2" marker-end="url(#a-teal)"/><rect x="421" y="116.5" width="58" height="19" rx="4" fill="#C9E4CA" stroke="none" stroke-width="0"/><text x="450" y="126" font-size="10" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">直接断开</text><text x="450" y="168" class="sm-m" fill="#4B5563">free(p)</text><text x="500" y="36" class="panel">b</text><text x="515" y="36" font-size="12" font-weight="600" fill="#1F2328">删除后: 父指针置 NULL, 其余结构不变</text><line x1="671.6" y1="92.8" x2="612.4" y2="137.2" stroke="#222222" stroke-width="1.15"/><line x1="700.4" y1="92.8" x2="759.6" y2="137.2" stroke="#222222" stroke-width="1.15"/><line x1="608.3" y1="162.8" x2="633.7" y2="199.2" stroke="#222222" stroke-width="1.15"/><line x1="763.7" y1="162.8" x2="738.3" y2="199.2" stroke="#222222" stroke-width="1.15"/><line x1="784.3" y1="162.8" x2="809.7" y2="199.2" stroke="#222222" stroke-width="1.15"/><line x1="586.5" y1="161.8" x2="552.0" y2="203.0" stroke="#3BA688" stroke-width="1.3" stroke-dasharray="4 3"/><rect x="528" y="203" width="48" height="22" rx="4" fill="#F2F3F5" stroke="#8C929C" stroke-width="1"/><text x="552" y="214" class="lbl" font-size="10" fill="#7B828E">NULL</text><circle cx="686" cy="82" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="686" y="82" class="lbl" font-size="13" fill="#1F2328">45</text><circle cx="598" cy="148" r="18" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="598" y="148" class="lbl" font-size="13" fill="#1F2328">24</text><circle cx="774" cy="148" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="774" y="148" class="lbl" font-size="13" fill="#1F2328">73</text><circle cx="644" cy="214" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="644" y="214" class="lbl" font-size="13" fill="#1F2328">37</text><circle cx="728" cy="214" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="728" y="214" class="lbl" font-size="13" fill="#1F2328">61</text><circle cx="820" cy="214" r="18" fill="#C8D9F8" stroke="#222222" stroke-width="1.2"/><text x="820" y="214" class="lbl" font-size="13" fill="#1F2328">90</text><text x="686" y="266" class="sm-c" fill="#3BA688">中序保持递增: 24 &lt; 37 &lt; 45 &lt; 61 &lt; 73 &lt; 90</text><rect x="18" y="294" width="864" height="28" rx="6" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="1"/><text x="28" y="312" class="m" font-size="10.5" font-weight="500" fill="#1F2328">Delete_BST 逻辑: node = NULL; parent-&gt;lchild = node; free(pfree);  // 若删除唯一根结点 (parent == NULL) 则 *T = NULL</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="274" viewBox="0 0 860 274" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="860" height="274" fill="#FFFFFF"/>
+  <text x="20" y="24" class="panel">a</text><text x="35" y="24" font-size="12" font-weight="600" fill="#1F2328">阶段 1 · 查找前驱结点 p(<tspan font-style="italic">i</tspan> = position − 1) 并分配新结点 pnew</text><rect x="92" y="148" width="88" height="40" rx="5" fill="#F2F3F5" stroke="#222222" stroke-width="1.05"/><path d="M 150 148 L 175 148 Q 180 148 180 153 L 180 183 Q 180 188 175 188 L 150 188 Z" fill="#FFFFFF"/><line x1="150" y1="148" x2="150" y2="188" stroke="#222222" stroke-width="0.95"/><text x="121" y="168" class="lbl" font-size="12.5" fill="#1F2328">Head</text><circle cx="165" cy="168" r="2.8" fill="#222222"/><rect x="242" y="148" width="88" height="40" rx="5" fill="#FDF3E7" stroke="#222222" stroke-width="1.15"/><path d="M 300 148 L 325 148 Q 330 148 330 153 L 330 183 Q 330 188 325 188 L 300 188 Z" fill="#FFFFFF"/><line x1="300" y1="148" x2="300" y2="188" stroke="#222222" stroke-width="0.95"/><text x="271" y="168" class="lbl" font-size="12.5" fill="#1F2328">12</text><circle cx="315" cy="168" r="2.8" fill="#222222"/><rect x="486" y="148" width="88" height="40" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="1.05"/><path d="M 544 148 L 569 148 Q 574 148 574 153 L 574 183 Q 574 188 569 188 L 544 188 Z" fill="#FFFFFF"/><line x1="544" y1="148" x2="544" y2="188" stroke="#222222" stroke-width="0.95"/><text x="515" y="168" class="lbl" font-size="12.5" fill="#1F2328">24</text><circle cx="559" cy="168" r="2.8" fill="#222222"/><rect x="636" y="148" width="88" height="40" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="1.05"/><path d="M 694 148 L 719 148 Q 724 148 724 153 L 724 183 Q 724 188 719 188 L 694 188 Z" fill="#FFFFFF"/><line x1="694" y1="148" x2="694" y2="188" stroke="#222222" stroke-width="0.95"/><text x="665" y="168" class="lbl" font-size="12.5" fill="#1F2328">37</text><line x1="700" y1="181" x2="718" y2="155" stroke="#8C929C" stroke-width="1.1"/><line x1="72" y1="168" x2="90" y2="168" stroke="#487CB3" stroke-width="1.4" marker-end="url(#a-cerulean)"/><rect x="42" y="158" width="30" height="20" rx="4" fill="#E8F0FD" stroke="none"/><text x="57" y="168" class="m" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">L</text><text x="748" y="168" class="m" font-size="12" font-weight="600" fill="#7B828E" dominant-baseline="central">NULL</text><line x1="169" y1="168" x2="239" y2="168" stroke="#222222" stroke-width="1.3" marker-end="url(#a-ink)"/><line x1="319" y1="168" x2="483" y2="168" stroke="#222222" stroke-width="1.3" marker-end="url(#a-ink)"/><text x="408" y="156" class="xs-c m" fill="#4B5563">原 p-&gt;next</text><line x1="563" y1="168" x2="633" y2="168" stroke="#222222" stroke-width="1.3" marker-end="url(#a-ink)"/><path d="M 136 144 L 136.0 126.0 Q 136 120 142.0 120.0 L 276.0 120.0 Q 282 120 282.0 126.0 L 282 144" fill="none" stroke="#B57B16" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a-honey)"/><rect x="138" y="98.5" width="140" height="19" rx="4" fill="#FDECC8" stroke="none" stroke-width="0"/><text x="208" y="108" font-size="10" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central"><tspan font-style="italic">i</tspan> = 0 → 1 (遍历定位)</text><text x="136" y="204" class="sm-m" fill="#7B828E"><tspan font-style="italic">i</tspan> = 0 (头结点)</text><line x1="286" y1="209" x2="286" y2="191" stroke="#D96B43" stroke-width="1.4" marker-end="url(#a-coral)"/><rect x="232" y="209" width="108" height="20" rx="4" fill="#FBE4CC" stroke="none"/><text x="286" y="219" class="" font-size="10.5" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">p (前驱, <tspan font-style="italic">i</tspan> = 1)</text><text x="530" y="204" class="sm-m" fill="#7B828E"><tspan font-style="italic">i</tspan> = 2 (目标插入位)</text><text x="680" y="204" class="sm-m" fill="#7B828E"><tspan font-style="italic">i</tspan> = 3</text><rect x="364" y="60" width="88" height="38" rx="5" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><path d="M 422 60 L 447 60 Q 452 60 452 65 L 452 93 Q 452 98 447 98 L 422 98 Z" fill="#FFFFFF"/><line x1="422" y1="60" x2="422" y2="98" stroke="#222222" stroke-width="0.95"/><text x="393" y="79" class="lbl" font-size="12.5" fill="#1F2328">18</text><text x="437" y="79" class="lbl-m" font-size="12" fill="#3BA688">?</text><line x1="344" y1="79" x2="362" y2="79" stroke="#3BA688" stroke-width="1.4" marker-end="url(#a-teal)"/><rect x="296" y="69" width="48" height="20" rx="4" fill="#EBF5EC" stroke="none"/><text x="320" y="79" class="m" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">pnew</text><rect x="476" y="54" width="290" height="48" rx="6" fill="#FFFFFF" stroke="#3BA688" stroke-width="1" stroke-dasharray="3 2"/><text x="490" y="72" class="m" font-size="10.8" fill="#3BA688">pnew = (LinkList)malloc(sizeof(LNode));</text><text x="490" y="90" class="m" font-size="10.8" fill="#1F2328">pnew-&gt;data = 18; // 待接入位置 2</text>
+</svg>

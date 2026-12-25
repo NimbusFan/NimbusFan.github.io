@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="880" height="290" fill="#FFFFFF"/>
+  <line x1="296.0" y1="50.0" x2="296.0" y2="236.0" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <line x1="584.0" y1="50.0" x2="584.0" y2="236.0" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <text x="20" y="30" class="panel">b</text><text x="35" y="30" font-size="12" font-weight="600" fill="#1F2328">各棵树分别转为“左孩子—右兄弟”二叉树 (各根右子树均为空)</text><rect x="38.5" y="56" width="99" height="20" rx="4" fill="#C8D9F8" stroke="none" stroke-width="0"/><text x="88" y="66" font-size="10.2" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">B₁ (由 T₁ 转换)</text><line x1="139.0" y1="108.0" x2="184.0" y2="108.0" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="196" cy="108" r="12" fill="#FDF3E7" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3.5 2.5"/><text x="196" y="108" class="m" font-size="11" fill="#D96B43" text-anchor="middle" dominant-baseline="central">∅</text><text x="218" y="108" class="xs" fill="#D96B43" dominant-baseline="central">rchild 空</text><line x1="113.8" y1="122.9" x2="88.2" y2="169.1" stroke="#D96B43" stroke-width="1.8"/><line x1="97.0" y1="184.0" x2="143.0" y2="184.0" stroke="#3BA688" stroke-width="1.8" marker-end="url(#a-teal)"/><circle cx="122" cy="108" r="17" fill="#C8D9F8" stroke="#222222" stroke-width="1.15"/><text x="122" y="108" class="lbl" font-size="12.5" fill="#1F2328">A</text><circle cx="80" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="80" y="184" class="lbl" font-size="12" fill="#1F2328">A1</text><circle cx="162" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="162" y="184" class="lbl" font-size="12" fill="#1F2328">A2</text><text x="152" y="226" class="m" font-size="10" fill="#4B5563" text-anchor="middle">A.lchild = A1, A1.rchild = A2</text><rect x="326.5" y="56" width="99" height="20" rx="4" fill="#C9E4CA" stroke="none" stroke-width="0"/><text x="376" y="66" font-size="10.2" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">B₂ (由 T₂ 转换)</text><line x1="427.0" y1="108.0" x2="472.0" y2="108.0" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="484" cy="108" r="12" fill="#FDF3E7" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3.5 2.5"/><text x="484" y="108" class="m" font-size="11" fill="#D96B43" text-anchor="middle" dominant-baseline="central">∅</text><text x="506" y="108" class="xs" fill="#D96B43" dominant-baseline="central">rchild 空</text><line x1="401.8" y1="122.9" x2="376.2" y2="169.1" stroke="#D96B43" stroke-width="1.8"/><circle cx="410" cy="108" r="17" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="410" y="108" class="lbl" font-size="12.5" fill="#1F2328">B</text><circle cx="368" cy="184" r="17" fill="#FFFFFF" stroke="#3BA688" stroke-width="1.35"/><text x="368" y="184" class="lbl" font-size="12" fill="#1F2328">B1</text><text x="440" y="226" class="m" font-size="10" fill="#4B5563" text-anchor="middle">B.lchild = B1</text><rect x="614.5" y="56" width="99" height="20" rx="4" fill="#D9F2FB" stroke="none" stroke-width="0"/><text x="664" y="66" font-size="10.2" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">B₃ (由 T₃ 转换)</text><line x1="715.0" y1="108.0" x2="760.0" y2="108.0" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="772" cy="108" r="12" fill="#FDF3E7" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3.5 2.5"/><text x="772" y="108" class="m" font-size="11" fill="#D96B43" text-anchor="middle" dominant-baseline="central">∅</text><text x="794" y="108" class="xs" fill="#D96B43" dominant-baseline="central">rchild 空</text><line x1="689.8" y1="122.9" x2="664.2" y2="169.1" stroke="#D96B43" stroke-width="1.8"/><line x1="673.0" y1="184.0" x2="719.0" y2="184.0" stroke="#3BA688" stroke-width="1.8" marker-end="url(#a-teal)"/><circle cx="698" cy="108" r="17" fill="#D9F2FB" stroke="#222222" stroke-width="1.15"/><text x="698" y="108" class="lbl" font-size="12.5" fill="#1F2328">C</text><circle cx="656" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="656" y="184" class="lbl" font-size="12" fill="#1F2328">C1</text><circle cx="738" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="738" y="184" class="lbl" font-size="12" fill="#1F2328">C2</text><text x="728" y="226" class="m" font-size="10" fill="#4B5563" text-anchor="middle">C.lchild = C1, C1.rchild = C2</text><line x1="132" y1="266" x2="156" y2="266" stroke="#D96B43" stroke-width="2"/><text x="162" y="266" font-size="10.5" fill="#4B5563" dominant-baseline="central">左指针 lchild (长子)</text><line x1="295" y1="266" x2="319" y2="266" stroke="#3BA688" stroke-width="2" marker-end="url(#a-teal)"/><text x="325" y="266" font-size="10.5" fill="#4B5563" dominant-baseline="central">右指针 rchild (右兄弟)</text><circle cx="475" cy="266" r="6" fill="#FDF3E7" stroke="#D96B43" stroke-width="1.15" stroke-dasharray="3 2"/><text x="487" y="266" font-size="10.5" fill="#4B5563" dominant-baseline="central">各根空闲 rchild (下一步串接)</text>
+</svg>

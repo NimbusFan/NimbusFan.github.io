@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="880" height="306" fill="#FFFFFF"/>
+  <line x1="397.0" y1="40.0" x2="397.0" y2="286.0" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <text x="20" y="24" class="panel">a</text><text x="35" y="24" font-size="12" font-weight="600" fill="#1F2328">后进先出 (LIFO) 访问约束</text><path d="M 142 110 L 142 250 L 266 250 L 266 110" fill="#FFFFFF" stroke="#222222" stroke-width="2.2" stroke-linejoin="round"/><rect x="150" y="206" width="108" height="36" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="204" y="224" class="lbl" font-size="14" fill="#1F2328">A</text><rect x="150" y="164" width="108" height="36" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="204" y="182" class="lbl" font-size="14" fill="#1F2328">B</text><rect x="150" y="122" width="108" height="36" rx="5" fill="#FBE4CC" stroke="#222222" stroke-width="1.15"/><text x="204" y="140" class="lbl" font-size="14" fill="#1F2328">C</text><rect x="39.5" y="58.5" width="73" height="19" rx="4" fill="#C9E4CA" stroke="none" stroke-width="0"/><text x="76" y="68" font-size="10.5" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">Push 入栈</text><path d="M 122 68 L 178.0 68.0 Q 184 68 184.0 74.0 L 184 114" fill="none" stroke="#3BA688" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a-teal)"/><text x="76" y="96" class="xs-c m" fill="#3BA688">A → B → C</text><rect x="298.5" y="58.5" width="67" height="19" rx="4" fill="#FBE4CC" stroke="none" stroke-width="0"/><text x="332" y="68" font-size="10.5" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">Pop 出栈</text><path d="M 224 114 L 224.0 74.0 Q 224 68 230.0 68.0 L 286 68" fill="none" stroke="#D96B43" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a-coral)"/><text x="332" y="96" class="xs-c m" fill="#D96B43">C → B → A</text><text x="204" y="272" class="sm-c" fill="#4B5563">栈底封闭 (禁止增删)· 仅栈顶开放操作</text><text x="406" y="24" class="panel">b</text><text x="421" y="24" font-size="12" font-weight="600" fill="#1F2328">顺序栈内存模型 SqStack</text><rect x="514" y="236" width="104" height="36" rx="4" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="566" y="254" class="lbl" font-size="13" fill="#1F2328">'A'</text><text x="504" y="254" class="xs m" text-anchor="end" dominant-baseline="central">[0]</text><rect x="514" y="200" width="104" height="36" rx="4" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="566" y="218" class="lbl" font-size="13" fill="#1F2328">'B'</text><text x="504" y="218" class="xs m" text-anchor="end" dominant-baseline="central">[1]</text><rect x="514" y="164" width="104" height="36" rx="4" fill="#C9E4CA" stroke="#222222" stroke-width="1"/><text x="566" y="182" class="lbl" font-size="13" fill="#1F2328">'C'</text><text x="504" y="182" class="xs m" text-anchor="end" dominant-baseline="central">[2]</text><rect x="514" y="128" width="104" height="36" rx="4" fill="#FEF7E6" stroke="#D96B43" stroke-width="1" stroke-dasharray="4 3"/><text x="566" y="146" class="lbl" font-size="10.5" fill="#1F2328">下一可写位</text><text x="504" y="146" class="xs m" text-anchor="end" dominant-baseline="central">[3]</text><rect x="514" y="64" width="104" height="36" rx="4" fill="#F2F3F5" stroke="#D0D5DD" stroke-width="1" stroke-dasharray="4 3"/><text x="566" y="82" class="lbl" font-size="10.5" fill="#7B828E">空闲</text><text x="504" y="82" class="xs m" text-anchor="end" dominant-baseline="central">[M-1]</text><text x="566" y="114" class="sm-c" fill="#7B828E">⋮</text><line x1="464" y1="254" x2="480" y2="254" stroke="#487CB3" stroke-width="1.4" marker-end="url(#a-cerulean)"/><rect x="418" y="244" width="46" height="20" rx="4" fill="#E8F0FD" stroke="none"/><text x="441" y="254" class="m" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">base</text><line x1="464" y1="146" x2="480" y2="146" stroke="#D96B43" stroke-width="1.4" marker-end="url(#a-coral)"/><rect x="418" y="136" width="46" height="20" rx="4" fill="#FBE4CC" stroke="none"/><text x="441" y="146" class="m" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">top</text><rect x="642" y="64" width="198" height="42" rx="6" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="1"/><text x="741" y="79.53999999999999" class="lbl" font-size="11" fill="#1F2328">栈空条件</text><text x="741" y="93.4" class="sm-c" font-size="10.5" fill="#1F2328">S-&gt;top == S-&gt;base</text><rect x="642" y="116" width="198" height="42" rx="6" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="1"/><text x="741" y="131.54" class="lbl" font-size="11" fill="#1F2328">当前元素个数</text><text x="741" y="145.4" class="sm-c" font-size="10.5" fill="#487CB3">S-&gt;top − S-&gt;base</text><rect x="642" y="168" width="198" height="42" rx="6" fill="#FDF3E7" stroke="#222222" stroke-width="1"/><text x="741" y="183.54" class="lbl" font-size="11" fill="#1F2328">栈满条件</text><text x="741" y="197.4" class="sm-c" font-size="10.5" fill="#D96B43">top − base == stacksize</text><rect x="642" y="220" width="198" height="42" rx="6" fill="#EBF5EC" stroke="#222222" stroke-width="1"/><text x="741" y="235.54" class="lbl" font-size="11" fill="#1F2328">读取栈顶元素</text><text x="741" y="249.4" class="sm-c" font-size="10.5" fill="#3BA688">*(S-&gt;top − 1)</text>
+</svg>

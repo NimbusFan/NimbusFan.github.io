@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="880" height="296" fill="#FFFFFF"/>
+  <text x="20" y="24" class="panel">a</text><text x="35" y="24" font-size="12" font-weight="600" fill="#1F2328">队尾回绕后的物理数组 Q-&gt;base[0..7] (QMAXSIZE = 8, rere &lt; front)</text><rect x="80" y="122" width="90" height="46" fill="#C9E4CA" stroke="#222222" stroke-width="1"/><text x="125" y="145" class="lbl" font-size="14" fill="#1F2328">E</text><text x="125" y="112" class="xs-c" font-size="10.5" fill="#7B828E">0</text><rect x="170" y="122" width="90" height="46" fill="#C9E4CA" stroke="#222222" stroke-width="1"/><text x="215" y="145" class="lbl" font-size="14" fill="#1F2328">F</text><text x="215" y="112" class="xs-c" font-size="10.5" fill="#7B828E">1</text><rect x="260" y="122" width="90" height="46" fill="#FEF7E6" stroke="#222222" stroke-width="1"/><text x="305" y="145" class="lbl" font-size="14" fill="#1F2328">空</text><text x="305" y="112" class="xs-c" font-size="10.5" fill="#7B828E">2</text><rect x="350" y="122" width="90" height="46" fill="#F2F3F5" stroke="#D0D5DD" stroke-width="1"/><text x="395" y="145" class="lbl" font-size="14" fill="#7B828E">空</text><text x="395" y="112" class="xs-c" font-size="10.5" fill="#7B828E">3</text><rect x="440" y="122" width="90" height="46" fill="#C8D9F8" stroke="#222222" stroke-width="1.15"/><text x="485" y="145" class="lbl" font-size="14" fill="#1F2328">A</text><text x="485" y="112" class="xs-c" font-size="10.5" fill="#7B828E">4</text><rect x="530" y="122" width="90" height="46" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="575" y="145" class="lbl" font-size="14" fill="#1F2328">B</text><text x="575" y="112" class="xs-c" font-size="10.5" fill="#7B828E">5</text><rect x="620" y="122" width="90" height="46" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="665" y="145" class="lbl" font-size="14" fill="#1F2328">C</text><text x="665" y="112" class="xs-c" font-size="10.5" fill="#7B828E">6</text><rect x="710" y="122" width="90" height="46" fill="#C8D9F8" stroke="#222222" stroke-width="1"/><text x="755" y="145" class="lbl" font-size="14" fill="#1F2328">D</text><text x="755" y="112" class="xs-c" font-size="10.5" fill="#7B828E">7</text><path d="M 755 102 L 755.0 70.3 Q 755 64.25 749.0 64.3 L 131.0 64.3 Q 125 64.25 125.0 70.3 L 125 100" fill="none" stroke="#D96B43" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a-coral)"/><rect x="339" y="52.5" width="202" height="19" rx="4" fill="#FBE4CC" stroke="none" stroke-width="0"/><text x="440" y="62" font-size="11" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">下标取模回绕: (7 + 1) % 8 = 0</text><line x1="305" y1="189" x2="305" y2="171" stroke="#D96B43" stroke-width="1.4" marker-end="url(#a-coral)"/><rect x="233" y="189" width="144" height="20" rx="4" fill="#FBE4CC" stroke="none"/><text x="305" y="199" class="" font-size="10.5" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">rere = 2 (下一写入位)</text><line x1="485" y1="189" x2="485" y2="171" stroke="#3BA688" stroke-width="1.4" marker-end="url(#a-teal)"/><rect x="427" y="189" width="116" height="20" rx="4" fill="#C9E4CA" stroke="none"/><text x="485" y="199" class="" font-size="10.5" font-weight="600" fill="#1F2328" text-anchor="middle" dominant-baseline="central">front = 4 (队头)</text><rect x="44" y="236" width="792" height="32" rx="6" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="0.95"/><text x="440" y="252" class="sm-c">逻辑队序 (FIFO): <tspan class="m" font-weight="700" fill="#487CB3">A[4] → B[5] → C[6] → D[7]</tspan> <tspan class="m" font-weight="700" fill="#3BA688">→ E[0] → F[1]</tspan>  |  <tspan class="m" font-weight="700" fill="#1F2328">Length = (2 − 4 + 8) % 8 = 6</tspan></text>
+</svg>

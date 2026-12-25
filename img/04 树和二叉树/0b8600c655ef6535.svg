@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="a-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#8C929C"/>
+    </marker>
+    <marker id="a-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="a-cerulean" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-honey" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+    <marker id="a-plum" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="a-crimson" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#C84B4B"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="880" height="270" fill="#FFFFFF"/>
+  <line x1="296.0" y1="50.0" x2="296.0" y2="226.0" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <line x1="584.0" y1="50.0" x2="584.0" y2="226.0" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <text x="20" y="30" class="panel">a</text><text x="35" y="30" font-size="12" font-weight="600" fill="#1F2328">原始森林 F = { T₁, T₂, T₃ }(互不相交的三棵普通树)</text><rect x="33" y="56" width="38" height="20" rx="4" fill="#C8D9F8" stroke="none" stroke-width="0"/><text x="52" y="66" font-size="11" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">T₁</text><line x1="142.4" y1="116.0" x2="105.6" y2="170.0" stroke="#487CB3" stroke-width="1.45"/><line x1="161.6" y1="116.0" x2="198.4" y2="170.0" stroke="#487CB3" stroke-width="1.45"/><circle cx="152" cy="102" r="21.5" fill="none" stroke="#487CB3" stroke-width="1" stroke-dasharray="3 2"/><circle cx="152" cy="102" r="17" fill="#C8D9F8" stroke="#222222" stroke-width="1.15"/><text x="152" y="102" class="lbl" font-size="12.5" fill="#1F2328">A</text><circle cx="96" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="96" y="184" class="lbl" font-size="12" fill="#1F2328">A1</text><circle cx="208" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="208" y="184" class="lbl" font-size="12" fill="#1F2328">A2</text><text x="152" y="216" class="sm-c" fill="#487CB3">根 A · 2 个孩子</text><rect x="321" y="56" width="38" height="20" rx="4" fill="#C9E4CA" stroke="none" stroke-width="0"/><text x="340" y="66" font-size="11" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">T₂</text><line x1="440.0" y1="119.0" x2="440.0" y2="167.0" stroke="#3BA688" stroke-width="1.45"/><circle cx="440" cy="102" r="21.5" fill="none" stroke="#3BA688" stroke-width="1" stroke-dasharray="3 2"/><circle cx="440" cy="102" r="17" fill="#C9E4CA" stroke="#222222" stroke-width="1.15"/><text x="440" y="102" class="lbl" font-size="12.5" fill="#1F2328">B</text><circle cx="440" cy="184" r="17" fill="#FFFFFF" stroke="#3BA688" stroke-width="1.35"/><text x="440" y="184" class="lbl" font-size="12" fill="#1F2328">B1</text><text x="440" y="216" class="sm-c" fill="#3BA688">根 B · 1 个孩子</text><rect x="609" y="56" width="38" height="20" rx="4" fill="#D9F2FB" stroke="none" stroke-width="0"/><text x="628" y="66" font-size="11" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">T₃</text><line x1="718.4" y1="116.0" x2="681.6" y2="170.0" stroke="#487CB3" stroke-width="1.45"/><line x1="737.6" y1="116.0" x2="774.4" y2="170.0" stroke="#487CB3" stroke-width="1.45"/><circle cx="728" cy="102" r="21.5" fill="none" stroke="#487CB3" stroke-width="1" stroke-dasharray="3 2"/><circle cx="728" cy="102" r="17" fill="#D9F2FB" stroke="#222222" stroke-width="1.15"/><text x="728" y="102" class="lbl" font-size="12.5" fill="#1F2328">C</text><circle cx="672" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="672" y="184" class="lbl" font-size="12" fill="#1F2328">C1</text><circle cx="784" cy="184" r="17" fill="#FFFFFF" stroke="#487CB3" stroke-width="1.35"/><text x="784" y="184" class="lbl" font-size="12" fill="#1F2328">C2</text><text x="728" y="216" class="sm-c" fill="#487CB3">根 C · 2 个孩子</text><text x="440" y="252" class="sm-c">第 1 步: 识别森林中的各棵独立树及其根结点 (A, B, C), 准备逐棵执行左孩子—右兄弟变换</text>
+</svg>
