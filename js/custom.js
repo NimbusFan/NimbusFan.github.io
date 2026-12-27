@@ -205,7 +205,42 @@
       if (!details.contains(event.target)) details.open = false
     })
   })
+  const filterTagsPage = input => {
+    const page = input.closest('[data-tags-page]')
+    if (!page) return
+    const query = input.value.trim().toLowerCase()
+    let totalVisible = 0
+    page.querySelectorAll('section.tags-card').forEach(card => {
+      const catMatched = Boolean(query && (card.dataset.categoryName || '').includes(query))
+      let visibleInCard = 0
+      card.querySelectorAll('a.tags-card-item').forEach(item => {
+        const visible = !query || catMatched || (item.dataset.tagName || '').includes(query)
+        item.hidden = !visible
+        if (visible) visibleInCard += 1
+      })
+      card.hidden = visibleInCard === 0
+      totalVisible += visibleInCard
+    })
+    page.querySelectorAll('.tags-col').forEach(col => {
+      col.hidden = !col.querySelector('section.tags-card:not([hidden])')
+    })
+    const empty = page.querySelector('.tags-empty')
+    if (empty) empty.hidden = totalVisible > 0
+    const sub = page.querySelector('.tags-sub')
+    if (sub) sub.textContent = query ? `匹配 ${totalVisible} 个标签` : (sub.dataset.defaultSummary || '')
+  }
+  document.addEventListener('input', event => {
+    if (event.target instanceof HTMLInputElement && event.target.matches('.tags-filter-input')) {
+      filterTagsPage(event.target)
+    }
+  })
   document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && event.target instanceof HTMLInputElement && event.target.matches('.tags-filter-input') && event.target.value) {
+      event.preventDefault()
+      event.target.value = ''
+      filterTagsPage(event.target)
+      return
+    }
     if (event.key === 'Escape' && sidebarDrag) {
       event.preventDefault()
       finishSidebarDrag(true)
