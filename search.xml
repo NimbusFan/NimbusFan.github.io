@@ -1177,7 +1177,7 @@
 <p>维护静态博客不必积累一长串固定重试命令。保留清楚的源文件边界、可重复的构建步骤，以及每一层的检查入口，下一次出现问题时才能缩小范围。</p>
 ]]></content>
       <categories>
-        <category>博客搭建</category>
+        <category>工程实践</category>
       </categories>
       <tags>
         <tag>Hexo</tag>
@@ -1404,7 +1404,7 @@
 <p>因为机器人跑在个人电脑上，合上笔记本盖子、系统休眠或断网都会导致掉线。如果打算长期挂机，记得在 Windows 电源选项里关闭自动休眠，并定期通过启动器备份实例目录（备份前先正常停止实例，防止 SQLite 数据库损坏）。</p>
 ]]></content>
       <categories>
-        <category>技术实践</category>
+        <category>工程实践</category>
       </categories>
       <tags>
         <tag>DeepSeek</tag>
@@ -1626,7 +1626,7 @@
 <p>欢迎访问 <a href="https://github.com/NimbusFan/TwinSync">GitHub 仓库</a> 试用体验，如果你在使用中遇到问题或有更好的架构建议，随时在 Issue 区交流。</p>
 ]]></content>
       <categories>
-        <category>项目实践</category>
+        <category>工程实践</category>
       </categories>
       <tags>
         <tag>TwinSync</tag>
@@ -1702,7 +1702,7 @@
 </ul>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>大数据与分布式计算</category>
       </categories>
       <tags>
@@ -1745,7 +1745,7 @@
 <p>线程中怎样回收任务结果，见 <a href="/2026/11/16/Python/%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python 线程池：任务调度、异常传播与资源回收">线程池的任务调度与异常传播</a>。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>进阶编程与工程基础</category>
       </categories>
       <tags>
@@ -1864,7 +1864,7 @@
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">链接对象 = Connection(</span><br><span class="line">    主机，</span><br><span class="line">    端口，</span><br><span class="line">    账户，</span><br><span class="line">    密码</span><br><span class="line">    autocommit = <span class="literal">True</span>	<span class="comment"># 设置自动提交</span></span><br><span class="line">)</span><br></pre></td></tr></table></figure>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>数据库与后端开发</category>
       </categories>
       <tags>
@@ -1926,7 +1926,7 @@
 <hr>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -1977,7 +1977,7 @@
 </ul>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -2119,7 +2119,7 @@
 <p>注意：input得到的数据永远都是字符串类型。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -2204,7 +2204,7 @@
 
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>进阶编程与工程基础</category>
       </categories>
       <tags>
@@ -2288,7 +2288,7 @@
 </ol>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -2358,7 +2358,7 @@
 <hr>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -2402,7 +2402,7 @@
 <p>可视化代码最终只有几行配置，真正需要说明的是：数据从哪里来、经过了什么检查，以及读者可以从图中得出多大的结论。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -2886,7 +2886,7 @@
 <p>通过ASCII码表，根据字符对应的码值数字来确定大小</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -2935,7 +2935,7 @@
 <p>文件处理代码值得检查的地方，往往就在这些失败路径上。成功读出一行，只验证了最顺利的一种情况。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -3016,7 +3016,7 @@
 <p><strong>层级法则：</strong> Python 完全通过缩进来确定层级的包含关系 。内层嵌套的 <code>if</code> 需要叠加缩进。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>基础语法与数据结构</category>
       </categories>
       <tags>
@@ -3050,7 +3050,7 @@
 <p>关于闭包与包装函数的讨论见 <a href="/2026/05/29/Python/%E9%97%AD%E5%8C%85%E3%80%81%E8%A3%85%E9%A5%B0%E5%99%A8%E4%B8%8E%E5%A4%9A%E7%BA%BF%E7%A8%8B/" title="Python 闭包与装饰器：状态捕获与函数包装">闭包与装饰器的状态捕获与函数包装</a>。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>进阶编程与工程基础</category>
       </categories>
       <tags>
@@ -3105,7 +3105,7 @@
 <p>如果被包装的函数还涉及并发或网络 I&#x2F;O，除了调用接口，还要检查任务何时结束、失败如何传递。相关例子见 <a href="/2026/11/16/Python/%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python 线程池：任务调度、异常传播与资源回收">线程与任务协作</a>、<a href="/2026/11/16/Python/Socket%E6%B6%88%E6%81%AF%E8%BE%B9%E7%95%8C/" title="TCP 消息边界：长度前缀协议与 Socket 读写">Socket 消息边界</a>。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>进阶编程与工程基础</category>
       </categories>
       <tags>
@@ -3147,7 +3147,7 @@
 <p>多线程共享也是新的需求。当前的容量判断和追加没有作为一个同步操作设计，不能直接把这个类交给多个生产线程。需要线程间任务传递时，可以从标准库的 <code>queue.Queue</code> 开始，相关讨论见 <a href="/2026/11/16/Python/%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python 线程池：任务调度、异常传播与资源回收">线程与任务协作</a>。</p>
 ]]></content>
       <categories>
-        <category>Python 技术笔记</category>
+        <category>Python</category>
         <category>面向对象程序设计</category>
       </categories>
       <tags>
@@ -3291,7 +3291,7 @@
 <figure class="highlight cpp"><table><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">ifndef</span> __DEFINE_H</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> __DEFINE_H</span></span><br><span class="line"></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> TRUE 1</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> FALSE 0</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> OK 1</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> ERROR 0</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> INFEASIBLE -1</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> OVERFLOW -2</span></span><br><span class="line"><span class="keyword">typedef</span> <span class="type">int</span> Status;</span><br><span class="line"></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br></pre></td></tr></table></figure>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>线性表</tag>
@@ -3407,7 +3407,7 @@
 <h3 id="手算一次出栈顺序"><a href="#手算一次出栈顺序" class="headerlink" title="手算一次出栈顺序"></a>手算一次出栈顺序</h3><p>输入 <code>8-3*2#</code>。乘号先归约，先弹出右操作数 2，再弹出左操作数 3，得到 6。减号归约时先弹出 6，再弹出 8，结果为 2。栈元素是单个数字字符，可用 <code>ch - &#39;0&#39;</code> 取数值。例程要求表达式有效且两个栈各自最多容纳 <code>MAXSTACK</code> 个元素。</p>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>C++</tag>
@@ -3487,7 +3487,7 @@
 <h3 id="用嵌套表检验长度与深度"><a href="#用嵌套表检验长度与深度" class="headerlink" title="用嵌套表检验长度与深度"></a>用嵌套表检验长度与深度</h3><p>约定原子深度为 0，空表深度为 1。<code>((),a)</code> 的长度为 2、深度为 2，表头是空表，表尾是 <code>(a)</code>。单元素表 <code>(a)</code> 的表尾是 <code>()</code>。空表本身不能再取表头或表尾。</p>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>C++</tag>
@@ -3599,7 +3599,7 @@
 <h3 id="逐位译码"><a href="#逐位译码" class="headerlink" title="逐位译码"></a>逐位译码</h3><p>按示例码表，<code>A=0</code>，<code>B=10</code>，<code>C=110</code>。读 <code>010110</code> 时，从根按位沿边走，每到叶子就输出该字符并回到根，依次得到 A、B、C。编码时要一并保存树或码表，译码端才能作同样的选择。末尾若停在内部结点，说明还有未组成码字的位。单字符字母表需要双方约定长度或专用码字。</p>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>C++</tag>
@@ -3796,7 +3796,7 @@
 <figure class="highlight cpp"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">CriticalPath</span><span class="params">(ALGraph *G)</span></span>;</span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br></pre></td></tr></table></figure>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>C++</tag>
@@ -3989,7 +3989,7 @@
 <p>散列冲突处理方式比较：开放定址把元素留在同一数组内，通过探测寻找槽位；链地址法将冲突元素组织为链表。前者缓存局部性通常较好，后者较易动态插删。</p>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>C++</tag>
@@ -4158,7 +4158,7 @@
 <p>这里 <code>d</code> 表示关键字位数、<code>r</code> 表示基数；以上均指常见的教学实现。排列 <code>[2甲, 2乙, 1]</code> 以最小值交换到首位后变成 <code>[1, 2乙, 2甲]</code>，可验证典型交换式选择排序的不稳定性。</p>
 ]]></content>
       <categories>
-        <category>数据结构</category>
+        <category>数据结构与算法</category>
       </categories>
       <tags>
         <tag>C++</tag>
