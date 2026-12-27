@@ -1102,7 +1102,7 @@
 <p>入门学习材料：<a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git &amp; GitHub Crash Course for Beginners</a>。具体命令参数与边界行为以文中各节链接的 Git 官方文档为准。</p>
 ]]></content>
       <categories>
-        <category>Git</category>
+        <category>Git 版本管理</category>
       </categories>
       <tags>
         <tag>Git</tag>
