@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="264" viewBox="0 0 850 264" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="v2-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="v2-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#6E7681"/>
+    </marker>
+    <marker id="v2-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="v2-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="v2-blue" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="v2-gold" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="850" height="264" fill="#FFFFFF"/>
+  <text x="20" y="24" class="panel">a</text><text x="35" y="24" font-size="12" font-weight="600" fill="#1F2328">Python 包的目录构成</text><rect x="20" y="38" width="466" height="206" rx="7" fill="#FFFFFF" stroke="#6E7681" stroke-width="1" stroke-dasharray="4 3"/><rect x="34" y="28" width="98" height="20" rx="3" fill="#FFFFFF"/><text x="83" y="38" class="lbl" font-size="11.5" font-weight="600">my_package/</text><rect x="38" y="56" width="430" height="46" rx="5" fill="#FBE4CC" stroke="#222222" stroke-width="1" stroke-dasharray="4 3"/><text x="253" y="73.02" class="lbl" font-size="12.5" font-weight="600" fill="#1F2328">__init__.py</text><text x="253" y="88.19999999999999" class="sm-c" font-size="10.5" fill="#4B5563">包标识文件 (区分普通目录) · 通过 __all__ 控制通配导入范围</text><rect x="38" y="122" width="136" height="38" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="0.9"/><text x="106" y="141" class="lbl" font-size="11.5" font-weight="500" fill="#1F2328">my_module_1.py</text><rect x="185" y="122" width="136" height="38" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="0.9"/><text x="253" y="141" class="lbl" font-size="11.5" font-weight="500" fill="#1F2328">my_module_2.py</text><rect x="332" y="122" width="136" height="38" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="0.9"/><text x="400" y="141" class="lbl" font-size="11.5" font-weight="500" fill="#1F2328">my_module_3.py</text><rect x="38" y="174" width="136" height="38" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="0.9"/><text x="106" y="193" class="lbl" font-size="11.5" font-weight="500" fill="#1F2328">my_module_4.py</text><rect x="185" y="174" width="136" height="38" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="0.9"/><text x="253" y="193" class="lbl" font-size="11.5" font-weight="500" fill="#1F2328">my_module_5.py</text><rect x="332" y="174" width="136" height="38" rx="5" fill="#C8D9F8" stroke="#222222" stroke-width="0.9"/><text x="400" y="193" class="lbl" font-size="11.5" font-weight="500" fill="#1F2328">my_module_n.py</text><text x="538" y="24" class="panel">b</text><text x="553" y="24" font-size="12" font-weight="600" fill="#1F2328">模块导入方式</text><path d="M 486 146 L 508.0 146.0 Q 514 146 514.0 140.0 L 514.0 88.0 Q 514 82 520.0 82.0 L 536 82" fill="none" stroke="#222222" stroke-width="1.15" stroke-linejoin="round" marker-end="url(#v2-ink)"/><path d="M 486 79 L 496.0 79.0 Q 502 79 502.0 85.0 L 502.0 200.0 Q 502 206 508.0 206.0 L 536 206" fill="none" stroke="#D96B43" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#v2-coral)"/><text x="538" y="56" font-size="11.5" font-weight="600" fill="#1F2328">方式 1 · 精确导入</text><rect x="538" y="66" width="290" height="32" rx="4" fill="#FFFFFF" stroke="#222222" stroke-width="1"/><text x="683" y="82" class="lbl" font-size="11" font-weight="500" fill="#1F2328">import my_package.my_module_1</text><rect x="538" y="106" width="290" height="32" rx="4" fill="#FFFFFF" stroke="#222222" stroke-width="1"/><text x="683" y="122" class="lbl" font-size="11" font-weight="500" fill="#1F2328">from my_package import my_module_1</text><line x1="538" y1="154" x2="828" y2="154" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="3 3"/><text x="538" y="174" font-size="11.5" font-weight="600" fill="#D96B43">方式 2 · 通配导入 (受 __all__ 约束)</text><rect x="538" y="184" width="290" height="44" rx="4" fill="#FBE5DA" stroke="#222222" stroke-width="1"/><text x="683" y="200.28" class="lbl" font-size="11.5" font-weight="600" fill="#1F2328">from my_package import *</text><text x="683" y="214.8" class="sm-c" font-size="10" fill="#4B5563">仅导入 __init__.py 中 __all__ 列出的模块</text>
+</svg>

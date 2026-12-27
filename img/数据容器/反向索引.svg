@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="210" viewBox="0 0 780 210" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <marker id="v2-ink" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#222222"/>
+    </marker>
+    <marker id="v2-muted" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#6E7681"/>
+    </marker>
+    <marker id="v2-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#3BA688"/>
+    </marker>
+    <marker id="v2-coral" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#D96B43"/>
+    </marker>
+    <marker id="v2-blue" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#487CB3"/>
+    </marker>
+    <marker id="v2-gold" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1.2 2 L 9 5 L 1.2 8 z" fill="#B57B16"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-variant-numeric: tabular-nums; }
+    .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+    .sec { font-size: 12px; font-weight: 700; fill: #333E4D; }
+    .lbl { font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .lbl-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 12.5px; font-weight: 500; fill: #1E242B; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .sm { font-size: 11px; font-weight: 400; fill: #4A5564; }
+    .sm-c { font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .sm-m { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+    .xs { font-size: 10px; font-weight: 400; fill: #6E7785; }
+    .xs-c { font-size: 10px; font-weight: 400; fill: #6E7785; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="780" height="210" fill="#FFFFFF"/>
+  <rect x="44" y="20" width="692" height="138" rx="7" fill="#FFFFFF" stroke="#222222" stroke-width="1"/><text x="62" y="41" font-size="12" font-weight="600" fill="#1F2328">my_list (len = 3)</text><rect x="584" y="30.5" width="140" height="19" rx="4" fill="#FBE5DA" stroke="none" stroke-width="0"/><text x="654" y="40" font-size="10.5" font-weight="500" fill="#1F2328" text-anchor="middle" dominant-baseline="central">换算: neg = pos − len</text><text x="175" y="65" class="xs-c">正向 [0]</text><rect x="82" y="74" width="186" height="46" rx="4" fill="#E8F0FD" stroke="#222222" stroke-width="1"/><text x="175" y="97" class="lbl" font-size="12" font-weight="500" fill="#1F2328">&quot;fanyunfei&quot;</text><rect x="151" y="127.5" width="48" height="19" rx="4" fill="#FBE5DA" stroke="#D96B43" stroke-width="0.85"/><text x="175" y="137" font-size="11" font-weight="500" fill="#D96B43" text-anchor="middle" dominant-baseline="central">[−3]</text><text x="389" y="65" class="xs-c">正向 [1]</text><rect x="296" y="74" width="186" height="46" rx="4" fill="#E8F0FD" stroke="#222222" stroke-width="1"/><text x="389" y="97" class="lbl" font-size="12" font-weight="500" fill="#1F2328">&quot;dashuaibi&quot;</text><rect x="365" y="127.5" width="48" height="19" rx="4" fill="#FBE5DA" stroke="#D96B43" stroke-width="0.85"/><text x="389" y="137" font-size="11" font-weight="500" fill="#D96B43" text-anchor="middle" dominant-baseline="central">[−2]</text><text x="603" y="65" class="xs-c">正向 [2]</text><rect x="510" y="74" width="186" height="46" rx="4" fill="#FBE4CC" stroke="#222222" stroke-width="1.2"/><text x="603" y="97" class="lbl" font-size="12" font-weight="500" fill="#1F2328">&quot;youqianduojin&quot;</text><rect x="579" y="127.5" width="48" height="19" rx="4" fill="#FBE5DA" stroke="#D96B43" stroke-width="0.85"/><text x="603" y="137" font-size="11" font-weight="500" fill="#D96B43" text-anchor="middle" dominant-baseline="central">[−1]</text><path d="M 696 178 L 82 178" fill="none" stroke="#D96B43" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#v2-coral)"/><text x="390" y="196" class="sm-c">反向索引方向: 末尾元素为 −1, 从右向左依次递减 −1 (my_list[−1] = &quot;youqianduojin&quot;)</text>
+</svg>
