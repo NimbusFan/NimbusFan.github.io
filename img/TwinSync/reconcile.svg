@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="475" viewBox="0 0 960 475" role="img" aria-labelledby="title desc" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
-  <title id="title">TwinSync 增量扫描流水线、离线双改冲突判定与同步方向策略</title>
-  <desc id="desc">面板 a 展示从事件监听和周期全量兜底出发，经 ScanQueue 路径合并、Scanner 按需哈希与 SyncEngine 双端清单比对产出四种决策；面板 b 展示 BothChanged 离线冲突判定机制；面板 c 以三线表总结三种同步方向策略。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="485" viewBox="0 0 960 485" role="img" aria-labelledby="title desc" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <title id="title">TwinSync 增量扫描流水线、离线双改冲突模型与同步方向策略</title>
+  <desc id="desc">面板 a 用路径折叠树、按需哈希分支与双端索引表微缩示意展示增量扫描到四种同步决策的流程；面板 b 展示 BothChanged 离线冲突状态图；面板 c 用三线表对比三种同步方向策略。</desc>
   <defs>
     <marker id="a-ink" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto">
       <path d="M 1.2 2 L 8.8 5 L 1.2 8 Z" fill="#222222"/>
     </marker>
-    <marker id="a-blue" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+    <marker id="a-blue" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
       <path d="M 1.2 2 L 8.8 5 L 1.2 8 Z" fill="#0072B4"/>
     </marker>
     <marker id="a-green" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto">
       <path d="M 1.2 2 L 8.8 5 L 1.2 8 Z" fill="#1F8A65"/>
     </marker>
     <marker id="a-amber" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto">
-      <path d="M 1.2 2 L 8.8 5 L 1.2 8 Z" fill="#C47B0A"/>
+      <path d="M 1.2 2 L 8.8 5 L 1.2 8 Z" fill="#B56E08"/>
     </marker>
     <marker id="a-red" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto">
       <path d="M 1.2 2 L 8.8 5 L 1.2 8 Z" fill="#C43D2D"/>
@@ -22,189 +22,224 @@
     text { font-family: 'Arial', 'Helvetica Neue', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-variant-numeric: tabular-nums; }
     .panel { font-family: 'Arial', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
     .ptitle { font-size: 12.5px; font-weight: 700; fill: #1E242B; }
-    .node-title { font-size: 11.4px; font-weight: 700; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
-    .micro { font-size: 9.4px; font-weight: 400; fill: #4A5564; dominant-baseline: central; }
-    .micro-c { font-size: 9.4px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
+    .node-zh { font-size: 11.4px; font-weight: 700; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
+    .micro { font-size: 9.2px; font-weight: 400; fill: #4A5564; dominant-baseline: central; }
+    .micro-c { font-size: 9.2px; font-weight: 400; fill: #4A5564; text-anchor: middle; dominant-baseline: central; }
     .th { font-size: 10.5px; font-weight: 700; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
-    .td-mode { font-size: 10.4px; font-weight: 600; fill: #1E242B; dominant-baseline: central; }
-    .chip-txt { font-size: 9.5px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+    .td-mode { font-size: 10.3px; font-weight: 600; fill: #1E242B; dominant-baseline: central; }
+    .chip { font-size: 9.4px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
     .dag-lbl { font-size: 10.5px; font-weight: 700; fill: #1E242B; text-anchor: middle; dominant-baseline: central; }
-    .note { font-size: 9.4px; font-weight: 400; fill: #5B6573; }
+    .note { font-size: 9.3px; font-weight: 400; fill: #5B6573; }
   </style>
 
-  <!-- Pure White CNS Canvas -->
-  <rect x="0" y="0" width="960" height="475" fill="#FFFFFF"/>
-  <rect x="0.5" y="0.5" width="959" height="474" rx="4" fill="none" stroke="#E5E9F0" stroke-width="1"/>
+  <!-- Pure White CNS Canvas (No Outer Frame) -->
+  <rect x="0" y="0" width="960" height="485" fill="#FFFFFF"/>
 
   <!-- Panel A Header -->
-  <text x="22" y="27" class="panel">a</text>
-  <text x="39" y="27" class="ptitle">增量扫描与双端清单核对流水线</text>
+  <text x="22" y="25" class="panel">a</text>
+  <text x="39" y="25" class="ptitle">增量扫描与双端清单核对流水线</text>
 
-  <!-- Stage 0: Triggers -->
-  <rect x="22" y="46" width="174" height="50" rx="5" fill="#FFFFFF" stroke="#222222" stroke-width="1.15"/>
-  <text x="109" y="63" class="node-title">FileSystemWatcher</text>
-  <text x="109" y="81" class="micro-c">实时事件捕获 · 强制重算哈希</text>
+  <!-- Stage 0: Event and Fallback Triggers -->
+  <rect x="22" y="46" width="152" height="50" rx="4.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.1"/>
+  <!-- Mini Event Pulse Glyph -->
+  <polyline points="32,71 37,71 40,62 44,79 48,66 51,71 56,71" fill="none" stroke="#1F8A65" stroke-width="1.35" stroke-linejoin="round"/>
+  <text x="63" y="63" font-size="10.4" font-weight="700" fill="#1E242B" dominant-baseline="central">FileSystemWatcher</text>
+  <text x="63" y="80" class="micro">实时事件 · 强制哈希</text>
 
-  <rect x="22" y="108" width="174" height="52" rx="5" fill="#F7F9FC" stroke="#5B6573" stroke-width="1.1" stroke-dasharray="4 2.5"/>
-  <text x="109" y="126" class="node-title">周期全量兜底扫描</text>
-  <text x="109" y="144" class="micro-c">正常 600 s / 监听异常 30 s</text>
+  <rect x="22" y="110" width="152" height="52" rx="4.5" fill="#F7F9FC" stroke="#5B6573" stroke-width="1.05" stroke-dasharray="4 2.5"/>
+  <!-- Mini Clock Glyph -->
+  <circle cx="42" cy="136" r="8" fill="#FFFFFF" stroke="#5B6573" stroke-width="1.1"/>
+  <polyline points="42,131 42,136 46,138" fill="none" stroke="#5B6573" stroke-width="1.1" stroke-linecap="round"/>
+  <text x="58" y="128" font-size="10.4" font-weight="700" fill="#1E242B" dominant-baseline="central">周期全量兜底</text>
+  <text x="58" y="145" class="micro">600 s (异常 30 s)</text>
 
-  <!-- Merge Arrows from Triggers to ScanQueue -->
-  <path d="M 196 71 L 210 71 L 210 103 L 225 103" fill="none" stroke="#222222" stroke-width="1.4" marker-end="url(#a-ink)"/>
-  <path d="M 196 134 L 210 134 L 210 103" fill="none" stroke="#5B6573" stroke-width="1.3" stroke-dasharray="3.5 2.5"/>
+  <!-- Merge Connector to Stage 1 -->
+  <path d="M 174 71 L 188 71 L 188 104 L 201 104" fill="none" stroke="#222222" stroke-width="1.35" marker-end="url(#a-ink)"/>
+  <path d="M 174 136 L 188 136 L 188 104" fill="none" stroke="#5B6573" stroke-width="1.25" stroke-dasharray="3.5 2.5"/>
 
-  <!-- Stage 1: ScanQueue -->
-  <rect x="228" y="54" width="168" height="98" rx="5" fill="#FDF3DC" stroke="#222222" stroke-width="1.15"/>
-  <text x="312" y="72" class="node-title">路径合并 (ScanQueue)</text>
-  <rect x="237" y="84" width="150" height="59" rx="4" fill="#FFFFFF" stroke="#E5CF9E" stroke-width="0.9"/>
-  <text x="245" y="99" class="micro">• 大小写不敏感路径去重</text>
-  <text x="245" y="115" class="micro">• 含父目录则折叠子路径</text>
-  <text x="245" y="131" font-size="9.2" font-weight="600" fill="#9A5B08" dominant-baseline="central">• 报错即触发下轮全量扫</text>
+  <!-- Stage 1: ScanQueue with Visual Path-Collapse Schematic -->
+  <rect x="204" y="46" width="176" height="116" rx="4.5" fill="#FDECC8" stroke="#222222" stroke-width="1.15"/>
+  <text x="292" y="62" class="node-zh">路径合并 (ScanQueue)</text>
+  <rect x="213" y="74" width="158" height="79" rx="3.5" fill="#FFFFFF" stroke="#E5CF9E" stroke-width="0.85"/>
+  <!-- Incoming Paths -->
+  <rect x="221" y="82" width="64" height="14" rx="2" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="0.75"/>
+  <text x="253" y="89" font-size="8.6" fill="#4A5564" text-anchor="middle" dominant-baseline="central">docs/a.md</text>
+  <rect x="221" y="100" width="64" height="14" rx="2" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="0.75"/>
+  <text x="253" y="107" font-size="8.6" fill="#4A5564" text-anchor="middle" dominant-baseline="central">docs/b.md</text>
+  <rect x="221" y="118" width="64" height="14" rx="2" fill="#FDF3DC" stroke="#E5CF9E" stroke-width="0.8"/>
+  <text x="253" y="125" font-size="8.6" font-weight="700" fill="#9A5B08" text-anchor="middle" dominant-baseline="central">docs/</text>
+  <!-- Merge Bracket -->
+  <path d="M 289 89 Q 296 89 296 95 L 296 104 Q 296 107 302 107 Q 296 107 296 110 L 296 119 Q 296 125 289 125" fill="none" stroke="#B56E08" stroke-width="1.15"/>
+  <line x1="302" y1="107" x2="314" y2="107" stroke="#B56E08" stroke-width="1.2" marker-end="url(#a-amber)"/>
+  <!-- Collapsed Target -->
+  <rect x="317" y="96" width="46" height="22" rx="3" fill="#FDECC8" stroke="#B56E08" stroke-width="0.95"/>
+  <text x="340" y="107" font-size="9.5" font-weight="700" fill="#9A5B08" text-anchor="middle" dominant-baseline="central">docs/</text>
+  <text x="292" y="143" font-size="8.7" fill="#5B6573" text-anchor="middle" dominant-baseline="central">去重 · 父目录折叠子路径</text>
 
   <!-- Arrow Stage 1 to Stage 2 -->
-  <line x1="396" y1="103" x2="424" y2="103" stroke="#222222" stroke-width="1.5" marker-end="url(#a-ink)"/>
+  <line x1="380" y1="104" x2="407" y2="104" stroke="#222222" stroke-width="1.45" marker-end="url(#a-ink)"/>
 
-  <!-- Stage 2: Scanner -->
-  <rect x="428" y="46" width="210" height="114" rx="5" fill="#DFEEE8" stroke="#222222" stroke-width="1.2"/>
-  <text x="533" y="64" class="node-title">按需哈希扫描 (Scanner)</text>
-  <rect x="437" y="76" width="192" height="75" rx="4" fill="#FFFFFF" stroke="#A6D4C2" stroke-width="0.9"/>
-  <text x="445" y="91" font-size="9.3" font-weight="700" fill="#15694B" dominant-baseline="central">全量：size &amp; mtimeMs 未变</text>
-  <text x="457" y="105" class="micro">→ 复用历史 SHA-256 哈希</text>
-  <text x="445" y="123" font-size="9.3" font-weight="600" fill="#1E242B" dominant-baseline="central">事件 / 变更 → 重算 SHA-256</text>
-  <text x="445" y="139" font-size="9.3" font-weight="600" fill="#B32E1F" dominant-baseline="central">删除 → 写墓碑 (deleted = true)</text>
+  <!-- Stage 2: Scanner with Decision Micro-Schematic -->
+  <rect x="410" y="46" width="212" height="116" rx="4.5" fill="#DFEEE8" stroke="#222222" stroke-width="1.15"/>
+  <text x="516" y="62" class="node-zh">按需哈希扫描 (Scanner)</text>
+  <rect x="419" y="74" width="194" height="79" rx="3.5" fill="#FFFFFF" stroke="#A6D4C2" stroke-width="0.85"/>
+  <!-- Row 1: Fast skip -->
+  <text x="427" y="88" font-size="9" fill="#4A5564" dominant-baseline="central">size &amp; mtimeMs 未变</text>
+  <line x1="523" y1="88" x2="536" y2="88" stroke="#1F8A65" stroke-width="1.15" marker-end="url(#a-green)"/>
+  <rect x="539" y="80" width="66" height="16" rx="2.5" fill="#DFEEE8"/>
+  <text x="572" y="88" font-size="8.8" font-weight="700" fill="#15694B" text-anchor="middle" dominant-baseline="central">复用哈希</text>
+  <!-- Row 2: Recompute -->
+  <text x="427" y="113" font-size="9" fill="#1E242B" dominant-baseline="central">事件路径 / 变更</text>
+  <line x1="504" y1="113" x2="517" y2="113" stroke="#0072B4" stroke-width="1.15" marker-end="url(#a-blue)"/>
+  <rect x="520" y="105" width="85" height="16" rx="2.5" fill="#DCEAF7"/>
+  <text x="562.5" y="113" font-size="8.8" font-weight="700" fill="#005A91" text-anchor="middle" dominant-baseline="central">SHA-256, rev++</text>
+  <!-- Row 3: Tombstone -->
+  <text x="427" y="138" font-size="9" fill="#B32E1F" dominant-baseline="central">文件消失</text>
+  <line x1="471" y1="138" x2="484" y2="138" stroke="#C43D2D" stroke-width="1.15" marker-end="url(#a-red)"/>
+  <rect x="487" y="130" width="118" height="16" rx="2.5" fill="#FCEAE6"/>
+  <text x="546" y="138" font-size="8.8" font-weight="700" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">deleted = true (墓碑)</text>
 
   <!-- Arrow Stage 2 to Stage 3 -->
-  <line x1="638" y1="103" x2="665" y2="103" stroke="#222222" stroke-width="1.5" marker-end="url(#a-ink)"/>
+  <line x1="622" y1="104" x2="649" y2="104" stroke="#222222" stroke-width="1.45" marker-end="url(#a-ink)"/>
 
-  <!-- Stage 3: SyncEngine Reconcile -->
-  <rect x="668" y="46" width="270" height="114" rx="5" fill="#EEF5FC" stroke="#0072B4" stroke-width="1.3"/>
-  <text x="680" y="64" font-size="11.4" font-weight="700" fill="#005A91" dominant-baseline="central">双端清单比对 (SyncEngine)</text>
-  <rect x="866" y="55" width="62" height="18" rx="3" fill="#DCEAF7" stroke="#9FC2E3" stroke-width="0.8"/>
-  <text x="897" y="64" class="chip-txt" fill="#005A91">TLS 索引</text>
+  <!-- Stage 3: SyncEngine Dual Index Stack Comparison -->
+  <rect x="652" y="46" width="286" height="116" rx="4.5" fill="#DCEAF7" stroke="#222222" stroke-width="1.15"/>
+  <text x="795" y="62" class="node-zh">双端清单比对 (SyncEngine)</text>
+  <rect x="661" y="74" width="268" height="79" rx="3.5" fill="#FFFFFF" stroke="#9FC2E3" stroke-width="0.85"/>
+  <!-- Mini Local Index Table -->
+  <rect x="670" y="81" width="106" height="48" rx="2.5" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="0.85"/>
+  <rect x="670" y="81" width="106" height="15" rx="2" fill="#E6EEF7"/>
+  <text x="723" y="88.5" font-size="8.8" font-weight="700" fill="#1E242B" text-anchor="middle" dominant-baseline="central">本地索引 (Local)</text>
+  <text x="676" y="106" font-size="8.4" fill="#4A5564">path · hash · size</text>
+  <text x="676" y="120" font-size="8.4" fill="#4A5564">rev · baseHash · del</text>
+  <!-- Bidirectional Diff Arrows -->
+  <line x1="780" y1="105" x2="808" y2="105" stroke="#0072B4" stroke-width="1.45" marker-start="url(#a-blue)" marker-end="url(#a-blue)"/>
+  <!-- Mini Remote Index Table -->
+  <rect x="812" y="81" width="108" height="48" rx="2.5" fill="#EEF5FC" stroke="#9FC2E3" stroke-width="0.85"/>
+  <rect x="812" y="81" width="108" height="15" rx="2" fill="#DCEAF7"/>
+  <text x="866" y="88.5" font-size="8.8" font-weight="700" fill="#005A91" text-anchor="middle" dominant-baseline="central">对端索引 (Remote)</text>
+  <text x="818" y="106" font-size="8.4" fill="#294D76">path · hash · size</text>
+  <text x="818" y="120" font-size="8.4" fill="#294D76">rev · baseHash · del</text>
+  <text x="795" y="142" font-size="8.8" font-weight="600" fill="#005A91" text-anchor="middle" dominant-baseline="central">按内容差异与本机同步方向输出动作</text>
 
-  <rect x="680" y="78" width="108" height="23" rx="3.5" fill="#FFFFFF" stroke="#9FC2E3" stroke-width="0.9"/>
-  <text x="734" y="89.5" font-size="9.5" font-weight="600" fill="#1E242B" text-anchor="middle" dominant-baseline="central">本地索引 (Local)</text>
-  <text x="803" y="89.5" font-size="11" font-weight="700" fill="#0072B4" text-anchor="middle" dominant-baseline="central">⇄</text>
-  <rect x="818" y="78" width="110" height="23" rx="3.5" fill="#FFFFFF" stroke="#9FC2E3" stroke-width="0.9"/>
-  <text x="873" y="89.5" font-size="9.5" font-weight="600" fill="#005A91" text-anchor="middle" dominant-baseline="central">对端索引 (Remote)</text>
+  <!-- 4-Way Orthogonal Decision Bus -->
+  <line x1="795" y1="162" x2="795" y2="180" stroke="#222222" stroke-width="1.3"/>
+  <line x1="131" y1="180" x2="828" y2="180" stroke="#222222" stroke-width="1.3"/>
+  <line x1="131" y1="180" x2="131" y2="195" stroke="#1F8A65" stroke-width="1.4" marker-end="url(#a-green)"/>
+  <line x1="363" y1="180" x2="363" y2="195" stroke="#0072B4" stroke-width="1.4" marker-end="url(#a-blue)"/>
+  <line x1="595" y1="180" x2="595" y2="195" stroke="#0072B4" stroke-width="1.4" marker-end="url(#a-blue)"/>
+  <line x1="828" y1="180" x2="828" y2="195" stroke="#C43D2D" stroke-width="1.4" marker-end="url(#a-red)"/>
 
-  <rect x="680" y="107" width="248" height="21" rx="3" fill="#FFFFFF" stroke="#C5DBF0" stroke-width="0.85"/>
-  <text x="804" y="117.5" font-size="9.2" font-weight="600" fill="#294D76" text-anchor="middle" dominant-baseline="central">path · hash · size · rev · baseHash · deleted</text>
-  <text x="804" y="144" font-size="9.4" font-weight="600" fill="#005A91" text-anchor="middle" dominant-baseline="central">结合内容状态与本机同步方向输出动作</text>
+  <!-- 4 Outcome Nodes (Crisp CNS Black Outlines + Flat Pastel Fills) -->
+  <rect x="22" y="198" width="218" height="54" rx="4.5" fill="#DFEEE8" stroke="#222222" stroke-width="1.1"/>
+  <text x="131" y="216" font-size="11.2" font-weight="700" fill="#15694B" text-anchor="middle" dominant-baseline="central">确认一致 (Ack)</text>
+  <text x="131" y="236" class="micro-c">内容一致 · 刷新 baseHash 基线</text>
 
-  <!-- 4-Way Decision Bus -->
-  <line x1="803" y1="160" x2="803" y2="177" stroke="#0072B4" stroke-width="1.4"/>
-  <line x1="131" y1="177" x2="827" y2="177" stroke="#0072B4" stroke-width="1.4"/>
-  <line x1="131" y1="177" x2="131" y2="192" stroke="#1F8A65" stroke-width="1.45" marker-end="url(#a-green)"/>
-  <line x1="363" y1="177" x2="363" y2="192" stroke="#0072B4" stroke-width="1.45" marker-end="url(#a-blue)"/>
-  <line x1="595" y1="177" x2="595" y2="192" stroke="#0072B4" stroke-width="1.45" marker-end="url(#a-blue)"/>
-  <line x1="827" y1="177" x2="827" y2="192" stroke="#C43D2D" stroke-width="1.45" marker-end="url(#a-red)"/>
+  <rect x="254" y="198" width="218" height="54" rx="4.5" fill="#DCEAF7" stroke="#222222" stroke-width="1.1"/>
+  <text x="363" y="216" font-size="11.2" font-weight="700" fill="#005A91" text-anchor="middle" dominant-baseline="central">推送变更 (Push)</text>
+  <text x="363" y="236" class="micro-c">仅本机偏离基线且允许发送</text>
 
-  <!-- 4 Decision Outcomes -->
-  <rect x="22" y="195" width="218" height="58" rx="5" fill="#F5FBF8" stroke="#1F8A65" stroke-width="1.2"/>
-  <text x="131" y="214" font-size="11.2" font-weight="700" fill="#15694B" text-anchor="middle" dominant-baseline="central">确认一致 (Ack)</text>
-  <text x="131" y="235" class="micro-c">内容哈希一致 · 更新 baseHash 基线</text>
+  <rect x="486" y="198" width="218" height="54" rx="4.5" fill="#DCEAF7" stroke="#222222" stroke-width="1.1"/>
+  <text x="595" y="216" font-size="11.2" font-weight="700" fill="#005A91" text-anchor="middle" dominant-baseline="central">拉取变更 (Pull)</text>
+  <text x="595" y="236" class="micro-c">仅对端偏离基线且允许接收</text>
 
-  <rect x="254" y="195" width="218" height="58" rx="5" fill="#EEF5FC" stroke="#0072B4" stroke-width="1.2"/>
-  <text x="363" y="214" font-size="11.2" font-weight="700" fill="#005A91" text-anchor="middle" dominant-baseline="central">推送变更 (Push)</text>
-  <text x="363" y="235" class="micro-c">仅本机偏离基线且本机允许发送</text>
-
-  <rect x="486" y="195" width="218" height="58" rx="5" fill="#EEF5FC" stroke="#0072B4" stroke-width="1.2"/>
-  <text x="595" y="214" font-size="11.2" font-weight="700" fill="#005A91" text-anchor="middle" dominant-baseline="central">拉取变更 (Pull)</text>
-  <text x="595" y="235" class="micro-c">仅对端偏离基线且本机允许接收</text>
-
-  <rect x="718" y="195" width="220" height="58" rx="5" fill="#FFF9F8" stroke="#C43D2D" stroke-width="1.2"/>
-  <text x="828" y="214" font-size="11.2" font-weight="700" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">冲突保留 / 跳过</text>
-  <text x="828" y="235" class="micro-c">双端修改 (BothChanged) 或方向受限</text>
+  <rect x="718" y="198" width="220" height="54" rx="4.5" fill="#FBE5DA" stroke="#222222" stroke-width="1.1"/>
+  <text x="828" y="216" font-size="11.2" font-weight="700" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">冲突保留 / 跳过</text>
+  <text x="828" y="236" class="micro-c">双端修改 (BothChanged) 或方向受限</text>
 
   <!-- Horizontal Dashed Panel Divider -->
-  <line x1="22" y1="269" x2="938" y2="269" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <line x1="22" y1="268" x2="938" y2="268" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
 
   <!-- Panel B: BothChanged Offline Conflict DAG -->
   <text x="22" y="292" class="panel">b</text>
   <text x="39" y="292" class="ptitle">离线双改冲突判定 (BothChanged)</text>
 
-  <rect x="22" y="305" width="452" height="137" rx="5" fill="#FFF9F8" stroke="#F0D0CB" stroke-width="1"/>
+  <rect x="22" y="306" width="452" height="146" rx="5" fill="#FFF9F8" stroke="#F0D0CB" stroke-width="0.95"/>
 
-  <!-- Conflict DAG Lines -->
-  <path d="M 70 364 Q 96 340 124 338" fill="none" stroke="#C47B0A" stroke-width="1.5" marker-end="url(#a-amber)"/>
-  <path d="M 70 374 Q 96 398 124 400" fill="none" stroke="#C47B0A" stroke-width="1.5" marker-end="url(#a-amber)"/>
-  <path d="M 155 338 Q 178 342 192 362" fill="none" stroke="#C43D2D" stroke-width="1.5" marker-end="url(#a-red)"/>
-  <path d="M 155 400 Q 178 396 192 376" fill="none" stroke="#C43D2D" stroke-width="1.5" marker-end="url(#a-red)"/>
-  <line x1="286" y1="369" x2="308" y2="369" stroke="#C43D2D" stroke-width="1.5" marker-end="url(#a-red)"/>
+  <!-- DAG Connectors -->
+  <path d="M 68 366 Q 92 344 118 342" fill="none" stroke="#B56E08" stroke-width="1.45" marker-end="url(#a-amber)"/>
+  <path d="M 68 376 Q 92 398 118 400" fill="none" stroke="#B56E08" stroke-width="1.45" marker-end="url(#a-amber)"/>
+  <path d="M 149 342 Q 172 345 186 364" fill="none" stroke="#C43D2D" stroke-width="1.45" marker-end="url(#a-red)"/>
+  <path d="M 149 400 Q 172 397 186 378" fill="none" stroke="#C43D2D" stroke-width="1.45" marker-end="url(#a-red)"/>
+  <line x1="278" y1="371" x2="300" y2="371" stroke="#C43D2D" stroke-width="1.45" marker-end="url(#a-red)"/>
 
-  <!-- Baseline Node h0 -->
-  <circle cx="56" cy="369" r="14" fill="#DCEAF7" stroke="#222222" stroke-width="1.15"/>
-  <text x="56" y="368.5" class="dag-lbl"><tspan font-style="italic">h</tspan><tspan dy="2.5" font-size="7.5">0</tspan></text>
-  <text x="56" y="395" font-size="9" fill="#5B6573" text-anchor="middle">确认基线</text>
+  <!-- Node h0 -->
+  <circle cx="54" cy="371" r="13.5" fill="#DCEAF7" stroke="#222222" stroke-width="1.15"/>
+  <text x="54" y="370.5" class="dag-lbl"><tspan font-style="italic">h</tspan><tspan dy="2.5" font-size="7.5" font-style="normal">0</tspan></text>
+  <text x="54" y="396" font-size="9" fill="#5B6573" text-anchor="middle">确认基线</text>
 
-  <!-- Forked Offline Nodes hA and hB -->
-  <text x="140" y="319" font-size="9.2" font-weight="600" fill="#9A5B08" text-anchor="middle">主机 A 离线修改</text>
-  <circle cx="140" cy="338" r="13" fill="#FDF3DC" stroke="#C47B0A" stroke-width="1.2"/>
-  <text x="140" y="337.5" class="dag-lbl" fill="#9A5B08"><tspan font-style="italic">h</tspan><tspan dy="2.5" font-size="7.5">A</tspan></text>
+  <!-- Offline Modified Nodes hA and hB -->
+  <text x="134" y="323" font-size="9.2" font-weight="600" fill="#9A5B08" text-anchor="middle">主机 A 离线修改</text>
+  <circle cx="134" cy="342" r="12.5" fill="#FDECC8" stroke="#222222" stroke-width="1.1"/>
+  <text x="134" y="341.5" class="dag-lbl"><tspan font-style="italic">h</tspan><tspan dy="2.5" font-size="7.5" font-style="normal">A</tspan></text>
 
-  <circle cx="140" cy="400" r="13" fill="#FDF3DC" stroke="#C47B0A" stroke-width="1.2"/>
-  <text x="140" y="399.5" class="dag-lbl" fill="#9A5B08"><tspan font-style="italic">h</tspan><tspan dy="2.5" font-size="7.5">B</tspan></text>
-  <text x="140" y="425" font-size="9.2" font-weight="600" fill="#9A5B08" text-anchor="middle">主机 B 离线修改</text>
+  <circle cx="134" cy="400" r="12.5" fill="#FDECC8" stroke="#222222" stroke-width="1.1"/>
+  <text x="134" y="399.5" class="dag-lbl"><tspan font-style="italic">h</tspan><tspan dy="2.5" font-size="7.5" font-style="normal">B</tspan></text>
+  <text x="134" y="424" font-size="9.2" font-weight="600" fill="#9A5B08" text-anchor="middle">主机 B 离线修改</text>
 
-  <!-- BothChanged Pill -->
-  <rect x="194" y="348" width="92" height="42" rx="4.5" fill="#FCEAE6" stroke="#C43D2D" stroke-width="1.15"/>
-  <text x="240" y="362" font-size="10.2" font-weight="700" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">BothChanged</text>
-  <text x="240" y="378" font-size="8.6" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">双端偏离基线</text>
+  <!-- BothChanged Detection Box -->
+  <rect x="188" y="350" width="90" height="42" rx="4" fill="#FCEAE6" stroke="#C43D2D" stroke-width="1.15"/>
+  <text x="233" y="364" font-size="10.2" font-weight="700" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">BothChanged</text>
+  <text x="233" y="380" font-size="8.6" fill="#B32E1F" text-anchor="middle" dominant-baseline="central">均偏离 baseHash</text>
 
-  <!-- Resolution Box -->
-  <rect x="312" y="317" width="150" height="113" rx="4.5" fill="#FFFFFF" stroke="#F0D0CB" stroke-width="0.95"/>
-  <rect x="322" y="325" width="70" height="16" rx="3" fill="#DFEEE8"/>
-  <text x="357" y="333" font-size="9" font-weight="700" fill="#15694B" text-anchor="middle" dominant-baseline="central">默认保护策略</text>
-  <text x="322" y="355" font-size="9.8" font-weight="700" fill="#1E242B" dominant-baseline="central">保留本机冲突副本</text>
-  <text x="322" y="372" class="micro">按高逻辑次序更新原路径</text>
-  <text x="322" y="387" class="micro">登记冲突供用户比对</text>
-  <line x1="322" y1="399" x2="452" y2="399" stroke="#F0D0CB" stroke-width="0.8"/>
-  <text x="322" y="414" font-size="8.8" fill="#5B6573" dominant-baseline="central">可选：按较新 mtime 胜出</text>
+  <!-- Output Two Mini File Icons (Original Path + Conflict Copy) -->
+  <rect x="301" y="317" width="164" height="123" rx="4" fill="#FFFFFF" stroke="#F0D0CB" stroke-width="0.9"/>
+  <text x="311" y="331" font-size="9.4" font-weight="700" fill="#15694B">默认策略：保留冲突副本</text>
+  <!-- Mini File 1: Original Path -->
+  <path d="M 312 342 L 323 342 L 327 346 L 327 362 L 312 362 Z" fill="#DCEAF7" stroke="#222222" stroke-width="0.95"/>
+  <path d="M 323 342 V 346 H 327" fill="none" stroke="#222222" stroke-width="0.85"/>
+  <text x="334" y="348" font-size="9.4" font-weight="700" fill="#1E242B" dominant-baseline="central">原路径更新</text>
+  <text x="334" y="360" font-size="8.6" fill="#5B6573" dominant-baseline="central">接收较高逻辑次序版本</text>
+  <!-- Mini File 2: Conflict Copy -->
+  <path d="M 312 374 L 323 374 L 327 378 L 327 394 L 312 394 Z" fill="#FDECC8" stroke="#B56E08" stroke-width="0.95"/>
+  <path d="M 323 374 V 378 H 327" fill="none" stroke="#B56E08" stroke-width="0.85"/>
+  <text x="334" y="380" font-size="9.4" font-weight="700" fill="#9A5B08" dominant-baseline="central">本机冲突副本</text>
+  <text x="334" y="392" font-size="8.6" fill="#5B6573" dominant-baseline="central">先保留未确认修改再登记</text>
+  <line x1="311" y1="406" x2="455" y2="406" stroke="#F0D0CB" stroke-width="0.8"/>
+  <text x="311" y="422" font-size="8.6" fill="#5B6573" dominant-baseline="central">可选：按较新 mtime 胜出</text>
 
   <!-- Vertical Dashed Divider -->
-  <line x1="490" y1="282" x2="490" y2="446" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <line x1="490" y1="282" x2="490" y2="454" stroke="#D8DCE2" stroke-width="0.9" stroke-dasharray="4 3"/>
 
-  <!-- Panel C: Sync Direction Policy Matrix -->
+  <!-- Panel C: Sync Direction Policy Matrix (Nature Three-Line Table) -->
   <text x="506" y="292" class="panel">c</text>
   <text x="523" y="292" class="ptitle">同步方向策略矩阵</text>
 
-  <!-- Nature Three-Line Table -->
   <line x1="506" y1="308" x2="938" y2="308" stroke="#222222" stroke-width="1.35"/>
-  <text x="514" y="322" font-size="10.5" font-weight="700" fill="#1E242B" dominant-baseline="central">同步模式</text>
-  <text x="674" y="322" class="th">本机推送</text>
-  <text x="772" y="322" class="th">远端写入/删除</text>
-  <text x="880" y="322" class="th">冲突处理</text>
-  <line x1="506" y1="336" x2="938" y2="336" stroke="#222222" stroke-width="0.95"/>
+  <text x="514" y="323" font-size="10.5" font-weight="700" fill="#1E242B" dominant-baseline="central">同步模式</text>
+  <text x="676" y="323" class="th">本机推送</text>
+  <text x="774" y="323" class="th">远端写入/删除</text>
+  <text x="880" y="323" class="th">冲突处理</text>
+  <line x1="506" y1="338" x2="938" y2="338" stroke="#222222" stroke-width="0.95"/>
 
-  <!-- Row 1: Bidirectional -->
-  <text x="514" y="354" class="td-mode">双向 (Bidirectional)</text>
-  <rect x="646" y="343.5" width="56" height="21" rx="3.5" fill="#DFEEE8"/>
-  <text x="674" y="354" class="chip-txt" fill="#15694B">允许</text>
-  <rect x="744" y="343.5" width="56" height="21" rx="3.5" fill="#DFEEE8"/>
-  <text x="772" y="354" class="chip-txt" fill="#15694B">允许</text>
-  <rect x="842" y="343.5" width="76" height="21" rx="3.5" fill="#FDF3DC"/>
-  <text x="880" y="354" class="chip-txt" fill="#9A5B08">保留副本</text>
-  <line x1="506" y1="371.5" x2="938" y2="371.5" stroke="#E8ECF1" stroke-width="0.85"/>
+  <!-- Row 1 -->
+  <text x="514" y="358" class="td-mode">双向 (Bidirectional)</text>
+  <rect x="648" y="347.5" width="56" height="21" rx="3" fill="#DFEEE8"/>
+  <text x="676" y="358" class="chip" fill="#15694B">允许</text>
+  <rect x="746" y="347.5" width="56" height="21" rx="3" fill="#DFEEE8"/>
+  <text x="774" y="358" class="chip" fill="#15694B">允许</text>
+  <rect x="842" y="347.5" width="76" height="21" rx="3" fill="#FDECC8"/>
+  <text x="880" y="358" class="chip" fill="#9A5B08">保留副本</text>
+  <line x1="506" y1="377" x2="938" y2="377" stroke="#E8ECF1" stroke-width="0.85"/>
 
-  <!-- Row 2: Send Only -->
-  <text x="514" y="389.5" class="td-mode">仅发送 (Send Only)</text>
-  <rect x="646" y="379" width="56" height="21" rx="3.5" fill="#DFEEE8"/>
-  <text x="674" y="389.5" class="chip-txt" fill="#15694B">允许</text>
-  <rect x="744" y="379" width="56" height="21" rx="3.5" fill="#FCEAE6"/>
-  <text x="772" y="389.5" class="chip-txt" fill="#B32E1F">拒绝</text>
-  <text x="880" y="389.5" class="micro-c" fill="#8C96A5">本机为准</text>
-  <line x1="506" y1="407" x2="938" y2="407" stroke="#E8ECF1" stroke-width="0.85"/>
+  <!-- Row 2 -->
+  <text x="514" y="396" class="td-mode">仅发送 (Send Only)</text>
+  <rect x="648" y="385.5" width="56" height="21" rx="3" fill="#DFEEE8"/>
+  <text x="676" y="396" class="chip" fill="#15694B">允许</text>
+  <rect x="746" y="385.5" width="56" height="21" rx="3" fill="#FCEAE6"/>
+  <text x="774" y="396" class="chip" fill="#B32E1F">拒绝</text>
+  <text x="880" y="396" class="micro-c" fill="#8C96A5">本机为准</text>
+  <line x1="506" y1="415" x2="938" y2="415" stroke="#E8ECF1" stroke-width="0.85"/>
 
-  <!-- Row 3: Receive Only -->
-  <text x="514" y="424.5" class="td-mode">仅接收 (Receive Only)</text>
-  <rect x="646" y="414" width="56" height="21" rx="3.5" fill="#FCEAE6"/>
-  <text x="674" y="424.5" class="chip-txt" fill="#B32E1F">不推送</text>
-  <rect x="744" y="414" width="56" height="21" rx="3.5" fill="#DFEEE8"/>
-  <text x="772" y="424.5" class="chip-txt" fill="#15694B">允许</text>
-  <text x="880" y="424.5" class="micro-c" fill="#8C96A5">仅核对接收</text>
-  <line x1="506" y1="442" x2="938" y2="442" stroke="#222222" stroke-width="1.35"/>
+  <!-- Row 3 -->
+  <text x="514" y="434" class="td-mode">仅接收 (Receive Only)</text>
+  <rect x="648" y="423.5" width="56" height="21" rx="3" fill="#FCEAE6"/>
+  <text x="676" y="434" class="chip" fill="#B32E1F">不推送</text>
+  <rect x="746" y="423.5" width="56" height="21" rx="3" fill="#DFEEE8"/>
+  <text x="774" y="434" class="chip" fill="#15694B">允许</text>
+  <text x="880" y="434" class="micro-c" fill="#8C96A5">仅核对接收</text>
+  <line x1="506" y1="452" x2="938" y2="452" stroke="#222222" stroke-width="1.35"/>
 
   <!-- Footnote -->
-  <text x="22" y="462" class="note">注：元数据快速跳过仅减少全量遍历的磁盘读取，不能替代内容哈希校验；baseHash 作为比较基线，当前实现不做文本三方合并。</text>
+  <text x="22" y="472" class="note">注：元数据快速跳过仅减少全量遍历的磁盘读取，不能替代内容哈希校验；baseHash 作为比较基线，当前实现不做文本三方合并。</text>
 </svg>
