@@ -11,103 +11,103 @@
 <tr>
 <th>场景</th>
 <th>首选命令</th>
-<th>详见</th>
+<th>章节</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>查看当前分支与简短工作区状态</td>
 <td><code>git status -sb</code></td>
-<td>见 2.1</td>
+<td>2.1</td>
 </tr>
 <tr>
 <td>查看未暂存 &#x2F; 已暂存差异</td>
 <td><code>git diff</code> &#x2F; <code>git diff --cached</code></td>
-<td>见 2.1</td>
+<td>2.1</td>
 </tr>
 <tr>
 <td>按代码块挑选内容加入暂存区</td>
 <td><code>git add -p</code></td>
-<td>见 2.2</td>
+<td>2.2</td>
 </tr>
 <tr>
 <td>补充修改最近一次未共享的提交</td>
 <td><code>git commit --amend --no-edit</code></td>
-<td>见 2.2</td>
+<td>2.2</td>
 </tr>
 <tr>
 <td>查看图形化提交历史与分支关系</td>
 <td><code>git log --oneline --decorate --graph --all -n 30</code></td>
-<td>见 2.3</td>
+<td>2.3</td>
 </tr>
 <tr>
 <td>追溯文件指定行范围的修改记录</td>
 <td><code>git blame -L 20,60 -- src/filter.py</code></td>
-<td>见 2.3</td>
+<td>2.3</td>
 </tr>
 <tr>
 <td>切换分支 &#x2F; 返回上一次检出的分支</td>
 <td><code>git switch &lt;branch&gt;</code> &#x2F; <code>git switch -</code></td>
-<td>见 3.1</td>
+<td>3.1</td>
 </tr>
 <tr>
 <td>将主分支最新提交整合到功能分支</td>
 <td><code>git merge origin/main</code> 或 <code>git rebase origin/main</code></td>
-<td>见 3.2</td>
+<td>3.2</td>
 </tr>
 <tr>
 <td>放弃当前存在冲突的合并或变基</td>
 <td><code>git merge --abort</code> &#x2F; <code>git rebase --abort</code></td>
-<td>见 3.3</td>
+<td>3.3</td>
 </tr>
 <tr>
 <td>首次推送功能分支并绑定上游</td>
 <td><code>git push -u origin &lt;branch&gt;</code></td>
-<td>见 4.1</td>
+<td>4.1</td>
 </tr>
 <tr>
 <td>基于最新主分支新建功能分支</td>
 <td><code>git fetch origin</code> -&gt; <code>git switch main</code> -&gt; <code>git merge --ff-only origin/main</code> -&gt; <code>git switch -c feat/...</code></td>
-<td>见 4.2</td>
+<td>4.2</td>
 </tr>
 <tr>
 <td>取消暂存，但保留工作区文件修改</td>
 <td><code>git restore --staged -- &lt;file&gt;</code></td>
-<td>见 5.2</td>
+<td>5.2</td>
 </tr>
 <tr>
 <td>丢弃某文件的未暂存修改</td>
 <td><code>git restore --worktree -- &lt;file&gt;</code></td>
-<td>见 5.2</td>
+<td>5.2</td>
 </tr>
 <tr>
 <td>撤回最近一次本地提交（保留改动）</td>
 <td><code>git reset --mixed HEAD~1</code> 或 <code>git reset --soft HEAD~1</code></td>
-<td>见 5.2</td>
+<td>5.2</td>
 </tr>
 <tr>
 <td>抵消一个已经推送共享的提交</td>
 <td><code>git revert &lt;commit&gt;</code></td>
-<td>见 5.2</td>
+<td>5.2</td>
 </tr>
 <tr>
 <td>临时存起当前未提交现场（含未跟踪文件）</td>
 <td><code>git stash push -u -m &quot;wip: ...&quot;</code></td>
-<td>见 5.3</td>
+<td>5.3</td>
 </tr>
 <tr>
 <td>找回误 reset 或误删的本地提交</td>
 <td><code>git reflog --date=iso</code> + <code>git branch rescue/... &lt;commit&gt;</code></td>
-<td>见 5.4</td>
+<td>5.4</td>
 </tr>
 <tr>
 <td>仅移植单个提交到当前分支</td>
 <td><code>git cherry-pick &lt;commit&gt;</code></td>
-<td>见 6.1</td>
+<td>6.1</td>
 </tr>
 <tr>
 <td>取消跟踪已入库文件但保留本地副本</td>
 <td><code>git rm --cached -- &lt;file&gt;</code></td>
-<td>见 6.2</td>
+<td>6.2</td>
 </tr>
 </tbody></table>
 <h2 id="一、核心模型与基础配置"><a href="#一、核心模型与基础配置" class="headerlink" title="一、核心模型与基础配置"></a>一、核心模型与基础配置</h2><h3 id="1-1-四个区域与命令流向"><a href="#1-1-四个区域与命令流向" class="headerlink" title="1.1 四个区域与命令流向"></a>1.1 四个区域与命令流向</h3><p>理解 Git 命令的关键，是区分文件在不同区域之间的流向：</p>
