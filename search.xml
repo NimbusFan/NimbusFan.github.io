@@ -3418,7 +3418,6 @@
 ]]></content>
       <categories>
         <category>Python</category>
-        <category>基础语法与数据结构</category>
       </categories>
       <tags>
         <tag>Python</tag>
@@ -3487,7 +3486,6 @@
 ]]></content>
       <categories>
         <category>Python</category>
-        <category>基础语法与数据结构</category>
       </categories>
       <tags>
         <tag>Python</tag>
@@ -3549,7 +3547,6 @@
 ]]></content>
       <categories>
         <category>Python</category>
-        <category>基础语法与数据结构</category>
       </categories>
       <tags>
         <tag>Python</tag>
@@ -3558,7 +3555,7 @@
   </entry>
   <entry>
     <title>Python（05）：函数进阶、作用域与匿名函数</title>
-    <url>/2026/03/17/Python/05%20%E5%87%BD%E6%95%B0%E8%BF%9B%E9%98%B6/</url>
+    <url>/2026/03/16/Python/05%20%E5%87%BD%E6%95%B0%E8%BF%9B%E9%98%B6/</url>
     <content><![CDATA[<h1 id="一、函数多返回值"><a href="#一、函数多返回值" class="headerlink" title="一、函数多返回值"></a>一、函数多返回值</h1><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">test_return</span>():</span><br><span class="line">    <span class="keyword">return</span> <span class="number">1</span>, <span class="string">&quot;Hello&quot;</span>, <span class="literal">True</span></span><br><span class="line">x, y, z = test_return()</span><br><span class="line"><span class="built_in">print</span>(x, y, z)</span><br></pre></td></tr></table></figure>
 
 <h1 id="二、函数多种传参方式"><a href="#二、函数多种传参方式" class="headerlink" title="二、函数多种传参方式"></a>二、函数多种传参方式</h1><h2 id="1-位置参数"><a href="#1-位置参数" class="headerlink" title="1. 位置参数"></a>1. 位置参数</h2><p>调用函数时根据函数定义的参数位置来传递参数</p>
@@ -3608,7 +3605,7 @@
   </entry>
   <entry>
     <title>Python（06）：数据容器、列表、元组、集合与字典</title>
-    <url>/2026/03/16/Python/06%20%E6%95%B0%E6%8D%AE%E5%AE%B9%E5%99%A8/</url>
+    <url>/2026/03/17/Python/06%20%E6%95%B0%E6%8D%AE%E5%AE%B9%E5%99%A8/</url>
     <content><![CDATA[<h1 id="一、数据容器"><a href="#一、数据容器" class="headerlink" title="一、数据容器"></a>一、数据容器</h1><p>一种可以容纳多份数据的数据类型，每一份数据称之为1个<strong>元素</strong>。元素可以是<strong>任意类型</strong>的数据。</p>
 <p>数据容器根据是<strong>否支持重复元素</strong>、<strong>是否可以修改</strong>、<strong>是否有序</strong>的不同，分为5类，分别是:<u>列表(list)</u>、<u>元组(tuple)</u>、<u>字符串(str)</u>、<u>集合(set)</u>、<u>字典(dict)</u></p>
 <hr>
@@ -4089,7 +4086,7 @@
   </entry>
   <entry>
     <title>Python（07）：常用内置函数与高阶操作</title>
-    <url>/2026/08/01/Python/07%20%E5%B8%B8%E7%94%A8%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0/</url>
+    <url>/2026/03/18/Python/07%20%E5%B8%B8%E7%94%A8%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0/</url>
     <content><![CDATA[<h1 id="一、常用内置函数"><a href="#一、常用内置函数" class="headerlink" title="一、常用内置函数"></a>一、常用内置函数</h1><h2 id="1-len"><a href="#1-len" class="headerlink" title="1. len()"></a>1. <code>len()</code></h2><p>获取字符串、列表、集合等对象的长度。</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="built_in">len</span>(nums)</span><br><span class="line"><span class="built_in">len</span>(s)</span><br></pre></td></tr></table></figure>
 
@@ -4173,7 +4170,7 @@
   </entry>
   <entry>
     <title>Python（08）：文件 I/O、文本编码与持久化</title>
-    <url>/2026/03/18/Python/08%20%E6%96%87%E4%BB%B6%E6%93%8D%E4%BD%9C/</url>
+    <url>/2026/03/24/Python/08%20%E6%96%87%E4%BB%B6%E6%93%8D%E4%BD%9C/</url>
     <content><![CDATA[<p>文件读写的语法很短，出问题时却经常牵涉三件不同的事：文件中的字节采用什么编码、程序一次加载多少内容、写入失败会留下什么状态。</p>
 <p>这里设定一个小任务：读取按行保存的事件记录，统计每个摄像头出现的次数，再生成一份 JSON 汇总。数据只用于演示，不是实际项目的运行记录。示例使用 Python 3.10 及以上版本。</p>
 <h2 id="一、JSONL-输入格式与输出约定"><a href="#一、JSONL-输入格式与输出约定" class="headerlink" title="一、JSONL 输入格式与输出约定"></a>一、JSONL 输入格式与输出约定</h2><p>将下面三行保存为 UTF-8 编码的 <code>events.jsonl</code>。JSONL 的约定是一行一个 JSON 值；本例进一步要求每行是包含 <code>camera</code> 字段的对象。</p>
@@ -4221,7 +4218,7 @@
   </entry>
   <entry>
     <title>Python（09）：异常处理、模块与包管理</title>
-    <url>/2026/03/24/Python/09%20%E5%BC%82%E5%B8%B8%E3%80%81%E6%A8%A1%E5%9D%97%E4%B8%8E%E5%8C%85/</url>
+    <url>/2026/03/26/Python/09%20%E5%BC%82%E5%B8%B8%E3%80%81%E6%A8%A1%E5%9D%97%E4%B8%8E%E5%8C%85/</url>
     <content><![CDATA[<h1 id="一、异常"><a href="#一、异常" class="headerlink" title="一、异常"></a>一、异常</h1><p>1.什么是异常:<br>程序运行的过程中出现了错误<br>2.bug是什么意思:<br>就是指异常的意思，历史上因为小虫子(bug)导致计算机失灵的案例，所以延续至今，bug就代表软件出现错误。</p>
 <hr>
 <h1 id="二、异常的捕获"><a href="#二、异常的捕获" class="headerlink" title="二、异常的捕获"></a>二、异常的捕获</h1><h2 id="1-捕获常规异常："><a href="#1-捕获常规异常：" class="headerlink" title="1. 捕获常规异常："></a>1. 捕获常规异常：</h2><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">try</span>:</span><br><span class="line">    可能发生错误的代码</span><br><span class="line"><span class="keyword">except</span>:</span><br><span class="line">    如果出现异常执行的代码</span><br></pre></td></tr></table></figure>
@@ -4333,7 +4330,7 @@
 <p>当系统确实存在稳定的自然顺序时，再考虑将其写进类型定义。只为了调用一次 <code>sorted</code> 就给类型补上全部比较方法，容易让局部需求变成所有调用者都要接受的规则。</p>
 <h2 id="六、组合、继承与可替换性"><a href="#六、组合、继承与可替换性" class="headerlink" title="六、组合、继承与可替换性"></a>六、组合、继承与可替换性</h2><p><code>FrameBuffer</code> 管理记录，<code>Frame</code> 描述记录，它们通过组合协作。当前没有多种必须互相替换的缓冲区实现，新增一个父类并不能减少实际复杂度。</p>
 <p>如果以后出现内存、磁盘等不同后端，可以先明确调用方究竟依赖 <code>append</code>、<code>snapshot</code> 中的哪些语义，再决定采用协议、抽象基类还是普通函数。所谓可替换，不只是方法名相同，还包括满容量、失败和返回值的约定相容。</p>
-<p>多线程共享也是新的需求。当前的容量判断和追加没有作为一个同步操作设计，不能直接把这个类交给多个生产线程。需要线程间任务传递时，可以从标准库的 <code>queue.Queue</code> 开始，相关讨论见 <a href="/2026/11/16/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python（12）：多线程与线程池任务协作">线程与任务协作</a>。</p>
+<p>多线程共享也是新的需求。当前的容量判断和追加没有作为一个同步操作设计，不能直接把这个类交给多个生产线程。需要线程间任务传递时，可以从标准库的 <code>queue.Queue</code> 开始，相关讨论见 <a href="/2026/05/28/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python（12）：多线程与线程池任务协作">线程与任务协作</a>。</p>
 ]]></content>
       <categories>
         <category>Python</category>
@@ -4345,7 +4342,7 @@
   </entry>
   <entry>
     <title>Python（11）：闭包与装饰器、状态捕获与函数包装</title>
-    <url>/2026/05/29/Python/11%20%E9%97%AD%E5%8C%85%E4%B8%8E%E8%A3%85%E9%A5%B0%E5%99%A8/</url>
+    <url>/2026/05/21/Python/11%20%E9%97%AD%E5%8C%85%E4%B8%8E%E8%A3%85%E9%A5%B0%E5%99%A8/</url>
     <content><![CDATA[<p>想给几个函数增加耗时记录，最直接的办法是在每个函数前后插入计时代码。但重复插入很快会出现差异：有的忘记记录失败，有的遗漏返回值，有的只支持固定参数。</p>
 <p>装饰器适合集中这层重复工作。理解它时，重点是包装前后还应保留哪些行为。下面从闭包开始，写一个可以独立运行的计时例子，使用 Python 3.10 及以上版本。</p>
 <h2 id="一、闭包的状态捕获与名称绑定"><a href="#一、闭包的状态捕获与名称绑定" class="headerlink" title="一、闭包的状态捕获与名称绑定"></a>一、闭包的状态捕获与名称绑定</h2><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">make_counter</span>():</span><br><span class="line">    count = <span class="number">0</span></span><br><span class="line"></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">increment</span>():</span><br><span class="line">        <span class="keyword">nonlocal</span> count</span><br><span class="line">        count += <span class="number">1</span></span><br><span class="line">        <span class="keyword">return</span> count</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> increment</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">first = make_counter()</span><br><span class="line">second = make_counter()</span><br><span class="line"></span><br><span class="line"><span class="built_in">print</span>(first(), first(), second())  <span class="comment"># 1 2 1</span></span><br></pre></td></tr></table></figure>
@@ -4386,7 +4383,7 @@
 <li>两个独立闭包是否各自维护状态。</li>
 </ul>
 <p>如果包装层开始修改返回值、吞掉异常、重试请求，它就承担了新的业务语义，需要重新定义测试和适用范围。不要因为这些操作都能写进一个 <code>wrapper</code>，就把它们混在同一层里。</p>
-<p>如果被包装的函数还涉及并发或网络 I&#x2F;O，除了调用接口，还要检查任务何时结束、失败如何传递。相关例子见 <a href="/2026/11/16/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python（12）：多线程与线程池任务协作">线程与任务协作</a>、<a href="/2026/11/16/Python/13%20Socket%E6%B6%88%E6%81%AF%E8%BE%B9%E7%95%8C/" title="Python（13）：TCP Socket 读写与消息边界协议">Socket 消息边界</a>。</p>
+<p>如果被包装的函数还涉及并发或网络 I&#x2F;O，除了调用接口，还要检查任务何时结束、失败如何传递。相关例子见 <a href="/2026/05/28/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python（12）：多线程与线程池任务协作">线程与任务协作</a>、<a href="/2026/05/29/Python/13%20Socket%E6%B6%88%E6%81%AF%E8%BE%B9%E7%95%8C/" title="Python（13）：TCP Socket 读写与消息边界协议">Socket 消息边界</a>。</p>
 ]]></content>
       <categories>
         <category>Python</category>
@@ -4399,7 +4396,7 @@
   </entry>
   <entry>
     <title>Python（12）：多线程与线程池任务协作</title>
-    <url>/2026/11/16/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/</url>
+    <url>/2026/05/28/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/</url>
     <content><![CDATA[<p>两个线程轮流打印字符串，可以说明任务同时处于运行状态，却没有回答实际代码里更重要的几个问题：任务结果放在哪里，一个任务失败是否影响其他任务，程序什么时候才算处理完成。</p>
 <p>这里把一组文本文件交给线程池统计行数。输入很小，例子不用于证明加速；重点是让结果和失败都有明确的归属。示例使用 Python 3.10 及以上版本。</p>
 <h2 id="一、任务提交与结果归属"><a href="#一、任务提交与结果归属" class="headerlink" title="一、任务提交与结果归属"></a>一、任务提交与结果归属</h2><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment"># thread-tasks.py</span></span><br><span class="line"><span class="keyword">from</span> concurrent.futures <span class="keyword">import</span> ThreadPoolExecutor, as_completed</span><br><span class="line"><span class="keyword">from</span> pathlib <span class="keyword">import</span> Path</span><br><span class="line"><span class="keyword">from</span> tempfile <span class="keyword">import</span> TemporaryDirectory</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">count_lines</span>(<span class="params">path: Path</span>) -&gt; <span class="built_in">int</span>:</span><br><span class="line">    <span class="keyword">with</span> path.<span class="built_in">open</span>(<span class="string">&quot;r&quot;</span>, encoding=<span class="string">&quot;utf-8&quot;</span>) <span class="keyword">as</span> stream:</span><br><span class="line">        <span class="keyword">return</span> <span class="built_in">sum</span>(<span class="number">1</span> <span class="keyword">for</span> _ <span class="keyword">in</span> stream)</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">scan_files</span>(<span class="params">paths: <span class="built_in">list</span>[Path]</span>) -&gt; <span class="built_in">tuple</span>[<span class="built_in">dict</span>[<span class="built_in">str</span>, <span class="built_in">int</span>], <span class="built_in">dict</span>[<span class="built_in">str</span>, <span class="built_in">str</span>]]:</span><br><span class="line">    results: <span class="built_in">dict</span>[<span class="built_in">str</span>, <span class="built_in">int</span>] = &#123;&#125;</span><br><span class="line">    errors: <span class="built_in">dict</span>[<span class="built_in">str</span>, <span class="built_in">str</span>] = &#123;&#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">with</span> ThreadPoolExecutor(max_workers=<span class="number">3</span>) <span class="keyword">as</span> pool:</span><br><span class="line">        futures = &#123;pool.submit(count_lines, path): path <span class="keyword">for</span> path <span class="keyword">in</span> paths&#125;</span><br><span class="line">        <span class="keyword">for</span> future <span class="keyword">in</span> as_completed(futures):</span><br><span class="line">            path = futures[future]</span><br><span class="line">            <span class="keyword">try</span>:</span><br><span class="line">                results[<span class="built_in">str</span>(path)] = future.result()</span><br><span class="line">            <span class="keyword">except</span> (OSError, UnicodeError) <span class="keyword">as</span> exc:</span><br><span class="line">                errors[<span class="built_in">str</span>(path)] = <span class="built_in">type</span>(exc).__name__</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> results, errors</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">if</span> __name__ == <span class="string">&quot;__main__&quot;</span>:</span><br><span class="line">    <span class="keyword">with</span> TemporaryDirectory() <span class="keyword">as</span> directory:</span><br><span class="line">        root = Path(directory)</span><br><span class="line">        first = root / <span class="string">&quot;first.txt&quot;</span></span><br><span class="line">        second = root / <span class="string">&quot;second.txt&quot;</span></span><br><span class="line">        missing = root / <span class="string">&quot;missing.txt&quot;</span></span><br><span class="line">        first.write_text(<span class="string">&quot;one\ntwo\n&quot;</span>, encoding=<span class="string">&quot;utf-8&quot;</span>)</span><br><span class="line">        second.write_text(<span class="string">&quot;three\n&quot;</span>, encoding=<span class="string">&quot;utf-8&quot;</span>)</span><br><span class="line"></span><br><span class="line">        results, errors = scan_files([first, second, missing])</span><br><span class="line">        <span class="built_in">print</span>(<span class="built_in">sorted</span>((Path(name).name, count) <span class="keyword">for</span> name, count <span class="keyword">in</span> results.items()))</span><br><span class="line">        <span class="built_in">print</span>(<span class="built_in">sorted</span>((Path(name).name, kind) <span class="keyword">for</span> name, kind <span class="keyword">in</span> errors.items()))</span><br></pre></td></tr></table></figure>
@@ -4420,7 +4417,7 @@
 <p>此外，队列保护的是入队、出队等操作，不会自动保护被传入对象内部所有后续修改。把一个可变对象交给多个线程之前，仍然要明确所有权。</p>
 <h2 id="五、I-O-并发与-GIL-的适用边界"><a href="#五、I-O-并发与-GIL-的适用边界" class="headerlink" title="五、I&#x2F;O 并发与 GIL 的适用边界"></a>五、I&#x2F;O 并发与 GIL 的适用边界</h2><p>I&#x2F;O 等待较多、任务之间相对独立时，可以考虑这种组织方式。对受 GIL 限制的常规 CPython 纯 Python 计算，不能仅凭增加线程数就推断会获得多核加速；扩展模块和解释器构建方式也会影响结果。</p>
 <p>先定义正确的结果与退出行为，再针对代表性负载比较吞吐、延迟和资源占用。本文没有将微小文件上的运行时间作为并发性能证据。</p>
-<p>关于闭包与包装函数的讨论见 <a href="/2026/05/29/Python/11%20%E9%97%AD%E5%8C%85%E4%B8%8E%E8%A3%85%E9%A5%B0%E5%99%A8/" title="Python（11）：闭包与装饰器、状态捕获与函数包装">闭包与装饰器的状态捕获与函数包装</a>。</p>
+<p>关于闭包与包装函数的讨论见 <a href="/2026/05/21/Python/11%20%E9%97%AD%E5%8C%85%E4%B8%8E%E8%A3%85%E9%A5%B0%E5%99%A8/" title="Python（11）：闭包与装饰器、状态捕获与函数包装">闭包与装饰器的状态捕获与函数包装</a>。</p>
 ]]></content>
       <categories>
         <category>Python</category>
@@ -4433,7 +4430,7 @@
   </entry>
   <entry>
     <title>Python（13）：TCP Socket 读写与消息边界协议</title>
-    <url>/2026/11/16/Python/13%20Socket%E6%B6%88%E6%81%AF%E8%BE%B9%E7%95%8C/</url>
+    <url>/2026/05/29/Python/13%20Socket%E6%B6%88%E6%81%AF%E8%BE%B9%E7%95%8C/</url>
     <content><![CDATA[<p>最初的 Socket 示例通常是 <code>send</code> 发送一段文字，<code>recv(1024)</code> 接收后打印。在很小的本地实验里，它可能恰好按预期工作，但代码中没有任何机制说明“一条消息到哪里结束”。</p>
 <p>TCP 提供字节流，不保留应用程序每次发送的消息边界。一次发送的内容可能需要多次读取，多次发送的内容也可能出现在一次读取中。因此，接收缓冲区大小不能代替协议设计。这个区别见 <a href="https://docs.python.org/3.12/howto/sockets.html">Python Socket HOWTO</a>。</p>
 <h2 id="一、长度前缀协议与消息约束"><a href="#一、长度前缀协议与消息约束" class="headerlink" title="一、长度前缀协议与消息约束"></a>一、长度前缀协议与消息约束</h2><p>本文采用：</p>
@@ -4463,7 +4460,7 @@
 <li>中文内容是否按编码后的字节长度处理。</li>
 </ul>
 <p>这些检查不依赖真实摄像头或远程服务器，可以先在本地完成。接口层的协议正确性与现场网络条件，应分别验证。</p>
-<p>线程中怎样回收任务结果，见 <a href="/2026/11/16/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python（12）：多线程与线程池任务协作">线程池的任务调度与异常传播</a>。</p>
+<p>线程中怎样回收任务结果，见 <a href="/2026/05/28/Python/12%20%E7%BA%BF%E7%A8%8B%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%8D%8F%E4%BD%9C/" title="Python（12）：多线程与线程池任务协作">线程池的任务调度与异常传播</a>。</p>
 ]]></content>
       <categories>
         <category>Python</category>
@@ -4476,7 +4473,7 @@
   </entry>
   <entry>
     <title>Python（14）：数据可视化、JSON 校验与 Pyecharts 实践</title>
-    <url>/2026/03/26/Python/14%20%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/</url>
+    <url>/2026/08/01/Python/14%20%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/</url>
     <content><![CDATA[<p>画图之前，先回答两个问题：输入数据是否满足约定，图中的数量究竟表示什么。否则，一张正常显示的图表，也可能在准确地展示错误结果。</p>
 <p>下面使用四条自造的统计记录，比较不同摄像头在同一个演示时间窗口中的事件数。数值仅用于说明处理流程，不能理解为真实摄像头的表现或识别准确率。</p>
 <h2 id="一、JSON-解析与对象序列化"><a href="#一、JSON-解析与对象序列化" class="headerlink" title="一、JSON 解析与对象序列化"></a>一、JSON 解析与对象序列化</h2><p>将下面内容保存为 UTF-8 编码的 <code>camera-counts.json</code>：</p>
@@ -4521,7 +4518,7 @@
   </entry>
   <entry>
     <title>Python（15）：数据库编程、SQL 语法与 MySQL 实践</title>
-    <url>/2026/05/21/Python/15%20SQL/</url>
+    <url>/2026/11/16/Python/15%20SQL/</url>
     <content><![CDATA[<h1 id="一、基础命令"><a href="#一、基础命令" class="headerlink" title="一、基础命令"></a>一、基础命令</h1><p>SQL语言分类：</p>
 <ul>
 <li>DDL (Data Definition Language)数据定义</li>
@@ -4638,7 +4635,7 @@
   </entry>
   <entry>
     <title>Python（16）：大数据处理与 PySpark RDD 编程基础</title>
-    <url>/2026/05/28/Python/16%20PySpark/</url>
+    <url>/2026/11/16/Python/16%20PySpark/</url>
     <content><![CDATA[<h1 id="一、基础准备"><a href="#一、基础准备" class="headerlink" title="一、基础准备"></a>一、基础准备</h1><p>PySpark的编程模型：</p>
 <ol>
 <li>通过SparkContext对象，完成数据输入</li>

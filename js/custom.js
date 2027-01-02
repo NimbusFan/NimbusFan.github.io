@@ -102,12 +102,19 @@
     const pathname = location.pathname.replace(/\/$/, '') || '/'
     document.querySelectorAll('#nav .menus_item > a').forEach(link => {
       const target = new URL(link.href).pathname.replace(/\/$/, '') || '/'
-      const active = target === '/' ? !/^\/(archives|tags|projects|about)(\/|$)/.test(pathname) : pathname === target || pathname.startsWith(target + '/')
+      let active = false
+      if (target === '/') {
+        active = pathname === '/'
+      } else if (target === '/posts') {
+        active = pathname === '/posts' || pathname.startsWith('/posts/') || pathname.startsWith('/categories/') || /^\/\d{4}\//.test(pathname)
+      } else {
+        active = pathname === target || pathname.startsWith(target + '/')
+      }
       if (active) link.setAttribute('aria-current', 'page')
       else link.removeAttribute('aria-current')
     })
     const all = document.querySelector('.profile-category[data-category="all"]')
-    all?.classList.toggle('is-active', document.getElementById('body-wrap')?.dataset.pageType === 'home')
+    all?.classList.toggle('is-active', pathname === '/posts' || pathname.startsWith('/posts/'))
   }
   window.addEventListener('scroll', () => {
     if (!scrollPending) {
@@ -272,4 +279,34 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true })
   else init()
   window.addEventListener('pjax:complete', init)
+
+  // Floating tooltip for overview heatmap squares and monthly trend points
+  let ovTipEl = null
+  const getOvTip = () => {
+    if (!ovTipEl) {
+      ovTipEl = document.createElement('div')
+      ovTipEl.className = 'ov-tooltip'
+      document.body.appendChild(ovTipEl)
+    }
+    return ovTipEl
+  }
+  const hideOvTip = () => { ovTipEl?.classList.remove('is-visible') }
+  document.addEventListener('pointerover', event => {
+    const target = event.target instanceof Element ? event.target.closest('[data-ov-tip]') : null
+    if (!target || !target.dataset.ovTip) return
+    const tip = getOvTip()
+    tip.textContent = target.dataset.ovTip
+    tip.classList.add('is-visible')
+    const rect = target.getBoundingClientRect()
+    const tipW = tip.offsetWidth
+    const tipH = tip.offsetHeight
+    const left = Math.max(12, Math.min(rect.left + rect.width / 2 - tipW / 2, innerWidth - tipW - 12))
+    const top = rect.top - tipH - 10 >= 12 ? rect.top - tipH - 10 : rect.bottom + 10
+    tip.style.left = `${left}px`
+    tip.style.top = `${top}px`
+  })
+  document.addEventListener('pointerout', event => {
+    if (event.target instanceof Element && event.target.closest('[data-ov-tip]')) hideOvTip()
+  })
+  document.addEventListener('pjax:send', hideOvTip)
 })()
