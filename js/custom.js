@@ -66,6 +66,8 @@
   const positionContactPopover = () => {
     const contact = document.querySelector('#aside-content .profile-contact[open]')
     if (!contact) return
+    const profilePane = contact.closest('.profile-sidebar')
+    if (!profilePane) return
     const panel = contact.querySelector('.contact-popover')
     if (!window.matchMedia('(min-width: 901px)').matches) {
       panel.style.removeProperty('left')
