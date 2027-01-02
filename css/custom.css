@@ -236,7 +236,8 @@ html.hide-aside #content-inner > #aside-content { display: none; }
 /* Dates + topic, title, then a short excerpt. No cover cards. */
 .feed-toolbar { display: flex; align-items: center; justify-content: space-between; padding-bottom: 20px; border-bottom: 1px solid var(--yf-line); }
 .feed-toolbar h1 { margin: 0; font-size: 19px; font-weight: 400; line-height: 1.5; }
-.feed-filter { position: relative; font-size: 14px; }
+.feed-count { color: var(--yf-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.feed-filter { display: none; position: relative; font-size: 14px; }
 .feed-filter summary { list-style: none; cursor: pointer; padding: 3px 4px; }
 .feed-filter summary::-webkit-details-marker { display: none; }
 .feed-filter summary::after { content: ""; display: inline-block; width: 6px; height: 6px; border-right: 1px solid; border-bottom: 1px solid; transform: rotate(45deg); vertical-align: 3px; margin-left: 13px; }
@@ -290,6 +291,8 @@ html.hide-aside #content-inner > #aside-content { display: none; }
 #article-container table th, #article-container table td { border-color: var(--yf-line); }
 #article-container table thead { background: var(--yf-soft); }
 #article-container blockquote { border-left-color: var(--yf-accent); }
+#article-container .katex { font-size: 1.04em; color: var(--yf-text); }
+#article-container .yf-math-block { margin: 18px 0; overflow-x: auto; text-align: center; }
 /* Repository cards only appear on posts with an explicit repository link. */
 #post .code-source {
   margin: 36px 0 24px;
@@ -518,6 +521,8 @@ html.is-resizing-sidebar #body-wrap #page-header #nav { transition: none; }
   .profile-contact { position: static; }
   .contact-popover { max-width: 100%; }
   .profile-section { display: none; }
+  .feed-toolbar .feed-count { display: none; }
+  .feed-toolbar .feed-filter { display: block; }
   #aside-content .sticky_layout { margin: 0; }
   #aside-content #card-toc { padding: 20px; border: 1px solid var(--yf-line); border-radius: 6px; background: var(--yf-surface); }
 }

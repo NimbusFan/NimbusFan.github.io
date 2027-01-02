@@ -102,7 +102,7 @@
     const pathname = location.pathname.replace(/\/$/, '') || '/'
     document.querySelectorAll('#nav .menus_item > a').forEach(link => {
       const target = new URL(link.href).pathname.replace(/\/$/, '') || '/'
-      const active = target === '/' ? !/^\/(projects|about)(\/|$)/.test(pathname) : pathname === target || pathname.startsWith(target + '/')
+      const active = target === '/' ? !/^\/(archives|tags|projects|about)(\/|$)/.test(pathname) : pathname === target || pathname.startsWith(target + '/')
       if (active) link.setAttribute('aria-current', 'page')
       else link.removeAttribute('aria-current')
     })
